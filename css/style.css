@@ -8,7 +8,7 @@ body {
 
 /* Bagian atas */
 header {
-  background-color: #1b5e20;
+  background-color: #1a4fa0;
   color: white;
   padding: 20px;
   text-align: center;
@@ -53,7 +53,7 @@ section {
 
 /* Bagian bawah */
 footer {
-  background-color: #1b5e20;
+  background-color: #1a4fa0;
   color: white;
   padding: 30px 20px 15px;
 }
@@ -109,15 +109,15 @@ th, td {
 
 th {
   width: 30%;
-  color: #1b5e20;
+  color: #1a4fa0;
 }
 
 /* Sambutan kepala sekolah */
 blockquote {
   margin: 0;
   padding: 15px 20px;
-  border-left: 5px solid #1b5e20;
-  background-color: #f1f8e9;
+  border-left: 5px solid #1a4fa0;
+  background-color: #eef4fc;
   font-style: italic;
 }
 
@@ -142,7 +142,7 @@ blockquote {
 
 .kartu-guru h3 {
   margin: 0 0 5px;
-  color: #1b5e20;
+  color: #1a4fa0;
 }
 
 .kartu-guru p {
@@ -188,7 +188,7 @@ address {
 
 /* Warna link di isi halaman */
 main a {
-  color: #1b5e20;
+  color: #1a4fa0;
 }
 
 /* Tombol hamburger, disembunyikan di laptop */
@@ -203,7 +203,7 @@ main a {
 
 /* Banner beranda */
 .hero {
-  background: linear-gradient(135deg, #1b5e20, #43a047);
+  background: linear-gradient(135deg, #1a4fa0, #2a6cca);
   color: white;
   text-align: center;
   padding: 50px 20px;
@@ -223,7 +223,7 @@ main a {
 .tombol {
   display: inline-block;
   background-color: white;
-  color: #1b5e20;
+  color: #1a4fa0;
   padding: 12px 25px;
   border-radius: 25px;
   text-decoration: none;
@@ -231,7 +231,7 @@ main a {
 }
 
 .tombol:hover {
-  background-color: #e8f5e9;
+  background-color: #e3edfa;
 }
 
 /* Link di footer */
@@ -247,7 +247,7 @@ footer a:hover {
 /* Judul halaman */
 .judul-halaman {
   text-align: center;
-  background: linear-gradient(135deg, #1b5e20, #43a047);
+  background: linear-gradient(135deg, #1a4fa0, #2a6cca);
   color: white;
 }
 
@@ -267,7 +267,7 @@ footer a:hover {
   padding: 25px 20px;
   border-radius: 12px;
   text-align: center;
-  border-top: 5px solid #1b5e20;
+  border-top: 5px solid #1a4fa0;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
   transition: transform 0.2s;
 }
@@ -282,7 +282,7 @@ footer a:hover {
 }
 
 .kartu-program h3 {
-  color: #1b5e20;
+  color: #1a4fa0;
   margin: 0 0 10px;
 }
 
@@ -317,7 +317,7 @@ nav a.aktif {
 .kotak-angka strong {
   display: block;
   font-size: 32px;
-  color: #1b5e20;
+  color: #1a4fa0;
 }
 
 .kotak-angka span {
@@ -327,12 +327,12 @@ nav a.aktif {
 
 /* Tombol versi hijau, untuk dipakai di latar putih */
 .tombol-hijau {
-  background-color: #1b5e20;
+  background-color: #1a4fa0;
   color: white;
 }
 
 .tombol-hijau:hover {
-  background-color: #2e7d32;
+  background-color: #2360b8;
 }
 
 main a.tombol-hijau {
@@ -344,10 +344,350 @@ main a.tombol-hijau {
   margin-top: 25px;
 }
 
+/* Tombol WhatsApp melayang */
+.tombol-wa {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 55px;
+  height: 55px;
+  background-color: #25d366;
+  color: white;
+  font-size: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+  z-index: 100;
+}
+
+.tombol-wa:hover {
+  transform: scale(1.1);
+}
+
+/* Tombol kembali ke atas */
+.tombol-atas {
+  position: fixed;
+  bottom: 85px;
+  right: 25px;
+  width: 46px;
+  height: 46px;
+  background-color: white;
+  color: #1a4fa0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  z-index: 100;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s, transform 0.2s;
+}
+
+.tombol-atas:hover {
+  transform: translateY(-3px);
+}
+
+.tombol-atas.muncul {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Logo sekolah di header */
+.logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: white;
+  margin-bottom: 10px;
+}
+
+/* Garis menu aktif pakai warna emas dari logo */
+nav a.aktif {
+  border-bottom-color: #f5b82e;
+}
+
+/* Logo dan nama sekolah berjajar */
+.identitas {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  text-align: left;
+}
+
+.identitas .logo {
+  margin-bottom: 0;
+}
+
+.identitas p {
+  margin: 4px 0 0;
+}
+
+/* Logo dan nama sekolah: di laptop bersusun ke bawah */
+.identitas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+/* Visi sekolah */
+.visi {
+  font-size: 20px;
+  font-weight: 600;
+  font-style: italic;
+  color: #1a4fa0;
+  text-align: center;
+  padding: 15px;
+  border-left: 5px solid #f5b82e;
+  background-color: #eef4fc;
+}
+
+/* Jarak antar butir daftar */
+section ol li {
+  margin-bottom: 8px;
+}
+
+/* Program unggulan berbentuk lambang */
+.daftar-lambang {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px 20px;
+  padding: 20px 0;
+}
+
+.lambang {
+  width: 200px;
+  box-sizing: border-box;
+  padding: 20px 10px;
+  border-radius: 20px;
+  text-align: center;
+  background-color: #fbfcfe;
+  border: 1px solid rgba(245, 184, 46, 0.25);
+  box-shadow: 0 2px 8px rgba(26, 79, 160, 0.06);
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.lambang:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(245, 184, 46, 0.35);
+  border-color: rgba(245, 184, 46, 0.7);
+}
+
+.lambang-lingkaran {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lambang-gambar {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.lambang-ikon {
+  font-size: 64px;
+  filter: brightness(0) invert(1);
+}
+
+.lambang-pita {
+  margin-top: 10px;
+  font-family: 'Kaushan Script', cursive;
+  font-size: 24px;
+  font-weight: 400;
+  color: #1a4fa0;
+}
+
+.lambang p {
+  color: #666;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.lambang-gambar {
+  width: 75%;
+  height: 75%;
+  object-fit: contain;
+}
+
+/* Ornamen bintang emas di bawah nama program */
+.lambang-pita::after {
+  content: "✦";
+  display: block;
+  margin-top: 4px;
+  color: #f5b82e;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+
+/* Program unggulan: susunan zig-zag */
+.daftar-zigzag {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.baris-program {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  background-color: white;
+  border-radius: 16px;
+  padding: 30px 40px;
+}
+
+.baris-program:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.gambar-program {
+  flex: 0 0 260px;
+  height: 260px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gambar-program img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.teks-program {
+  flex: 1;
+}
+
+.nomor-program {
+  color: #d99a14;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.teks-program h3 {
+  color: #1a4fa0;
+  font-size: 26px;
+  margin: 5px 0 0;
+}
+
+.teks-program h3::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 7px;
+  margin: 8px 0 15px;
+  background-color: #f5b82e;
+  border-radius: 50% 40% 60% 45% / 60% 50% 40% 55%;
+  transform: rotate(-2deg);
+  opacity: 0.85;
+}
+
+.teks-program p {
+  color: #555;
+  line-height: 1.7;
+}
+
+.daftar-centang {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.daftar-centang li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.daftar-centang li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #1a4fa0;
+  color: white;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Lingkaran emas tipis di sekeliling gambar */
+
+.baris-program:nth-child(even) .gambar-program::before {
+  border-radius: 45% 55% 40% 60% / 58% 42% 60% 40%;
+  transform: rotate(12deg);
+}
+
+.gambar-program img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+a.lambang {
+  display: block;
+  text-decoration: none;
+}
+
 /* Tampilan untuk layar kecil (HP) */
 @media (max-width: 600px) {
   header h1 {
     font-size: 24px;
+  }
+
+    .baris-program,
+  .baris-program:nth-child(even) {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .gambar-program {
+    flex-basis: auto;
+    width: 220px;
+    height: 220px;
+  }
+
+  .teks-program h3::after {
+    margin: 8px auto 15px;
+  }
+
+  .daftar-centang {
+    display: inline-block;
+    text-align: left;
+  }
+
+      .identitas {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 10px;
+    text-align: left;
+  }
+
+    .logo {
+    width: 55px;
+    height: 55px;
   }
 
       header {

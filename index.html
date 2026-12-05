@@ -4,32 +4,34 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SMP Negeri 2 Julok</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <header>
-    <h1>SMP Negeri 2 Julok</h1>
-    <p>Kabupaten Aceh Timur, Aceh</p>
-
-    <button class="tombol-menu" aria-label="Buka menu">☰</button>
-
-    <nav>
-      <ul>
-        <li><a href="index.html" class="aktif">Beranda</a></li>
-        <li><a href="program.html">Program</a></li>
-        <li><a href="guru.html">Guru & Staf</a></li>
-        <li><a href="kegiatan.html">Kegiatan</a></li>
-        <li><a href="kontak.html">Kontak & PPDB</a></li>
-      </ul>
-    </nav>
-  </header>
-
+  <div class="identitas">
+    <img src="img/logo.jpeg" alt="Logo SMP Negeri 2 Julok" class="logo">
+    <div>
+      <h1>SMP Negeri 2 Julok</h1>
+      <p>Kabupaten Aceh Timur, Aceh</p>
+    </div>
+  </div>
+  <button class="tombol-menu" aria-label="Buka menu">☰</button>
+  <nav>
+    <ul>
+      <li><a href="index.html" class="aktif">Beranda</a></li>
+      <li><a href="program.html">Program</a></li>
+      <li><a href="guru.html">Guru & Staf</a></li>
+      <li><a href="kegiatan.html">Kegiatan</a></li>
+      <li><a href="kontak.html">Kontak & PPDB</a></li>
+    </ul>
+  </nav>
+</header>
   <main>
     <section class="hero">
   <h2>Selamat Datang di SMP Negeri 2 Julok</h2>
-  <p>Membentuk generasi berakhlak mulia, cerdas, dan berprestasi.</p>
+  <p>"Terwujudnya peserta didik yang religius dan berkualitas"</p>
   <a href="profil.html" class="tombol">Lihat Profil Sekolah</a>
 </section>
 
@@ -53,21 +55,38 @@
 </section>
 
 <section>
-  <h2>Program Unggulan</h2>
-  <div class="daftar-program">
-    <article class="kartu-program">
-      <div class="ikon">📖</div>
-      <h3>Tahfidz Qur'an</h3>
-      <p>Penjelasan singkat program tahfidz.</p>
-    </article>
-    <article class="kartu-program">
-      <div class="ikon">⛺</div>
-      <h3>Pramuka</h3>
-      <p>Penjelasan singkat program pramuka.</p>
-    </article>
+  <h2 class="tengah">Program Unggulan</h2>
+  <div class="daftar-lambang">
+    <a href="program.html#tahfidz" class="lambang">
+  <div class="lambang-lingkaran">
+    <img src="img/program-tahfidz.png" alt="Ilustrasi Tahfidz Qur'an" class="lambang-gambar">
   </div>
+  <div class="lambang-pita">Tahfidz Qur'an</div>
+</a>
+
+<a href="program.html#pramuka" class="lambang">
+  <div class="lambang-lingkaran">
+    <img src="img/program-pramuka.png" alt="Ilustrasi Pramuka" class="lambang-gambar">
+  </div>
+  <div class="lambang-pita">Pramuka</div>
+</a>
+
+<a href="program.html#olahraga" class="lambang">
+  <div class="lambang-lingkaran">
+    <img src="img/program-olahraga.png" alt="Ilustrasi Olahraga" class="lambang-gambar">
+  </div>
+  <div class="lambang-pita">Olahraga</div>
+</a>
+
+<a href="program.html#seni" class="lambang">
+  <div class="lambang-lingkaran">
+    <img src="img/program-seni.png" alt="Ilustrasi Seni dan Kreativitas" class="lambang-gambar">
+  </div>
+  <div class="lambang-pita">Seni &amp; Kreativitas</div>
+</a>
+
   <p class="tengah">
-    <a href="program.html" class="tombol tombol-hijau">Lihat Semua Program</a>
+    <a href="program.html" class="tombol tombol-hijau">Lihat Detail Program</a>
   </p>
 </section>
 
@@ -105,6 +124,12 @@
 
   <p class="hak-cipta">&copy; 2026 SMP Negeri 2 Julok</p>
 </footer>
+<a href="#" class="tombol-atas" aria-label="Kembali ke atas">
+  <svg viewBox="0 0 24 24" width="24" height="24">
+    <path d="M6 20l6-5 6 5M6 15l6-5 6 5M6 10l6-5 6 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</a>
+<a href="https://wa.me/6280000000000" class="tombol-wa" target="_blank" rel="noopener" aria-label="Chat WhatsApp sekolah">💬</a>
 <script src="js/menu.js"></script>
 </body>
 </html>
