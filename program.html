@@ -3,138 +3,228 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Program Unggulan - SMP Negeri 2 Julok</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <title>Profil - SMP Negeri 2 Julok</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-   <header>
-  <div class="identitas">
-    <img src="img/logo.jpeg" alt="Logo SMP Negeri 2 Julok" class="logo">
-    <div>
-      <h1>SMP Negeri 2 Julok</h1>
-      <p>Kabupaten Aceh Timur, Aceh</p>
-    </div>
+ <header class="kepala">
+  <div class="wadah kepala-isi">
+    <a href="index.html" class="identitas">
+      <img src="img/logo.jpeg" alt="Logo SMP Negeri 2 Julok" class="logo">
+      <span class="identitas-teks">
+        <strong>SMP Negeri 2 Julok</strong>
+        <small>Kabupaten Aceh Timur</small>
+      </span>
+    </a>
+
+    <button class="tombol-menu" aria-label="Buka menu">☰</button>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="program.html" class="aktif">Program</a></li>
+        <li><a href="guru.html">Guru &amp; Staf</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="alumni.html">Alumni</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
   </div>
-  <button class="tombol-menu" aria-label="Buka menu">☰</button>
-  <nav>
-    <ul>
-      <li><a href="index.html">Beranda</a></li>
-      <li><a href="program.html" class="aktif">Program</a></li>
-      <li><a href="guru.html">Guru & Staf</a></li>
-      <li><a href="kegiatan.html">Kegiatan</a></li>
-      <li><a href="kontak.html">Kontak & PPDB</a></li>
-    </ul>
-  </nav>
-</header>       
+</header>
 
   <main>
-  <section class="judul-halaman">
-    <h2>Program Unggulan</h2>
-    <p>Kegiatan pembinaan untuk membentuk siswa yang berakhlak, terampil, dan berprestasi.</p>
-  </section>
-<div class="daftar-zigzag">
 
-  <article class="baris-program" id="tahfidz">
-    <div class="gambar-program">
-      <img src="img/program-tahfidz.png" alt="Ilustrasi Tahfidz Qur'an">
-    </div>
-    <div class="teks-program">
-      <span class="nomor-program">Program 01</span>
-      <h3>Tahfidz Qur'an</h3>
-      <p>Program menghafal Al-Qur'an untuk membentuk siswa yang dekat dengan Al-Qur'an dan menjadikannya pedoman dalam kehidupan sehari-hari, sesuai visi sekolah yang religius.</p>
-      <ul class="daftar-centang">
-        <li>Setoran hafalan dengan bimbingan guru</li>
-        <li>Muraja'ah (mengulang hafalan) bersama</li>
-        <li>Target hafalan sesuai jenjang kelas</li>
-      </ul>
-    </div>
-  </article>
+    <section class="banner">
+  <div class="banner-isi">
+    <span class="jejak">Beranda / Program</span>
+    <h1>Program Unggulan</h1>
+    <p>Empat program yang menjadi kebanggaan SMP Negeri 2 Julok.</p>
+  </div>
+</section>
 
-  <article class="baris-program" id="pramuka">
-    <div class="gambar-program">
-      <img src="img/program-pramuka.png" alt="Ilustrasi Pramuka">
-    </div>
-    <div class="teks-program">
-      <span class="nomor-program">Program 02</span>
-      <h3>Pramuka</h3>
-      <p>Kegiatan kepramukaan untuk melatih kedisiplinan, kemandirian, kepemimpinan, dan rasa cinta tanah air pada setiap siswa.</p>
-      <ul class="daftar-centang">
-        <li>Latihan rutin mingguan</li>
-        <li>Baris-berbaris dan keterampilan tali-temali</li>
-        <li>Perkemahan dan kegiatan alam terbuka</li>
-      </ul>
-    </div>
-  </article>
+<section class="program-halaman">
+  <div class="wadah">
 
-  <article class="baris-program" id="olahraga">
-    <div class="gambar-program">
-      <img src="img/program-olahraga.png" alt="Ilustrasi Olahraga">
+    <!-- TOMBOL PINTAS -->
+    <div class="pil">
+      <a href="program-tahfidz.html">Tahfidz Qur'an</a>
+      <a href="program-pramuka.html">Pramuka</a>
+      <a href="program-olahraga.html">Olahraga</a>
+      <a href="program-seni.html">Seni &amp; Kreativitas</a>
     </div>
-    <div class="teks-program">
-      <span class="nomor-program">Program 03</span>
-      <h3>Olahraga</h3>
-      <p>Pembinaan bakat olahraga siswa untuk menjaga kesehatan, membangun sportivitas, dan meraih prestasi di berbagai perlombaan.</p>
-      <ul class="daftar-centang">
-        <li>Sepak bola dan futsal</li>
-        <li>Bola voli dan bulu tangkis</li>
-        <li>Atletik dan persiapan lomba</li>
-      </ul>
-    </div>
-  </article>
+    <p class="pil-keterangan">Pilih program di atas untuk membuka halamannya, atau gulir ke bawah.</p>
 
-  <article class="baris-program" id="seni">
-    <div class="gambar-program">
-      <img src="img/program-seni.png" alt="Ilustrasi Seni dan Kreativitas">
-    </div>
-    <div class="teks-program">
-      <span class="nomor-program">Program 04</span>
-      <h3>Seni &amp; Kreativitas</h3>
-      <p>Wadah bagi siswa untuk mengembangkan bakat seni sekaligus melestarikan budaya Aceh.</p>
-      <ul class="daftar-centang">
-        <li>Tari tradisional Aceh</li>
-        <li>Musik dan seni suara</li>
-        <li>Menggambar dan kerajinan tangan</li>
-      </ul>
-    </div>
-  </article>
+    <!-- KARTU YANG MENUMPUK -->
+    <div class="tumpukan">
 
-</div>
-</main>
+      <article class="kartu-prog k1" id="tahfidz">
+        <div class="kartu-prog-foto">
+          <div class="foto-kosong">[Foto program Tahfidz]</div>
+          <svg class="cincin" viewBox="0 0 150 150" aria-hidden="true">
+            <defs><path id="lingkar1" d="M75 75 m-58 0 a58 58 0 1 1 116 0 a58 58 0 1 1 -116 0"/></defs>
+            <circle cx="75" cy="75" r="74" class="cincin-latar"/>
+            <text class="cincin-teks"><textPath href="#lingkar1">PROGRAM UNGGULAN • SMPN 2 JULOK •</textPath></text>
+            <text x="75" y="88" text-anchor="middle" class="cincin-no">01</text>
+          </svg>
+        </div>
+        <div class="kartu-prog-teks">
+          <span class="kartu-prog-label">Program 01 dari 04</span>
+          <h2>Tahfidz Qur'an</h2>
+          <p>Membiasakan siswa dekat dengan Al-Qur'an lewat setoran hafalan dan muraja'ah bersama.</p>
+          <ul class="centang">
+            <li>[Kegiatan 1]</li>
+            <li>[Kegiatan 2]</li>
+            <li>[Kegiatan 3]</li>
+          </ul>
+          <div class="kartu-prog-info">
+            <span><small>Jadwal</small><strong>[Hari, jam]</strong></span>
+            <span><small>Pembina</small><strong>[Nama pembina]</strong></span>
+          </div>
+          <a href="program-tahfidz.html" class="kartu-prog-tautan">Lihat detail program →</a>
+        </div>
+      </article>
 
-<footer>
-  <div class="footer-isi">
-    <div>
-      <h3>SMP Negeri 2 Julok</h3>
-      <p>Jl. Medan - Banda Aceh, Desa Alue Cek Doy, Kec. Julok, Kab. Aceh Timur, Aceh</p>
-    </div>
+      <article class="kartu-prog k2" id="pramuka">
+        <div class="kartu-prog-foto">
+          <div class="foto-kosong">[Foto program Pramuka]</div>
+          <svg class="cincin" viewBox="0 0 150 150" aria-hidden="true">
+            <defs><path id="lingkar2" d="M75 75 m-58 0 a58 58 0 1 1 116 0 a58 58 0 1 1 -116 0"/></defs>
+            <circle cx="75" cy="75" r="74" class="cincin-latar"/>
+            <text class="cincin-teks"><textPath href="#lingkar2">PROGRAM UNGGULAN • SMPN 2 JULOK •</textPath></text>
+            <text x="75" y="88" text-anchor="middle" class="cincin-no">02</text>
+          </svg>
+        </div>
+        <div class="kartu-prog-teks">
+          <span class="kartu-prog-label">Program 02 dari 04</span>
+          <h2>Pramuka</h2>
+          <p>Melatih kedisiplinan, kemandirian, dan kerja sama lewat latihan rutin dan perkemahan.</p>
+          <ul class="centang">
+            <li>[Kegiatan 1]</li>
+            <li>[Kegiatan 2]</li>
+            <li>[Kegiatan 3]</li>
+          </ul>
+          <div class="kartu-prog-info">
+            <span><small>Jadwal</small><strong>[Hari, jam]</strong></span>
+            <span><small>Pembina</small><strong>[Nama pembina]</strong></span>
+          </div>
+          <a href="program-pramuka.html" class="kartu-prog-tautan">Lihat detail program →</a>
+        </div>
+      </article>
 
-    <div>
-      <h3>Menu Cepat</h3>
-      <ul>
-        <li><a href="profil.html">Profil Sekolah</a></li>
-        <li><a href="program.html">Program Unggulan</a></li>
-        <li><a href="kontak.html">Info PPDB</a></li>
-      </ul>
-    </div>
+      <article class="kartu-prog k3" id="olahraga">
+        <div class="kartu-prog-foto">
+          <div class="foto-kosong">[Foto program Olahraga]</div>
+          <svg class="cincin" viewBox="0 0 150 150" aria-hidden="true">
+            <defs><path id="lingkar3" d="M75 75 m-58 0 a58 58 0 1 1 116 0 a58 58 0 1 1 -116 0"/></defs>
+            <circle cx="75" cy="75" r="74" class="cincin-latar"/>
+            <text class="cincin-teks"><textPath href="#lingkar3">PROGRAM UNGGULAN • SMPN 2 JULOK •</textPath></text>
+            <text x="75" y="88" text-anchor="middle" class="cincin-no">03</text>
+          </svg>
+        </div>
+        <div class="kartu-prog-teks">
+          <span class="kartu-prog-label">Program 03 dari 04</span>
+          <h2>Olahraga</h2>
+          <p>Menjaga kebugaran dan menyalurkan bakat lewat futsal, voli, bulu tangkis, dan atletik.</p>
+          <ul class="centang">
+            <li>[Kegiatan 1]</li>
+            <li>[Kegiatan 2]</li>
+            <li>[Kegiatan 3]</li>
+          </ul>
+          <div class="kartu-prog-info">
+            <span><small>Jadwal</small><strong>[Hari, jam]</strong></span>
+            <span><small>Pembina</small><strong>[Nama pembina]</strong></span>
+          </div>
+          <a href="program-olahraga.html" class="kartu-prog-tautan">Lihat detail program →</a>
+        </div>
+      </article>
 
-    <div>
-      <h3>Kontak</h3>
-      <p>Email: <a href="mailto:smp2julok@gmail.com">smp2julok@gmail.com</a></p>
-      <p>Telepon: (isi nanti)</p>
+      <article class="kartu-prog k4" id="seni">
+        <div class="kartu-prog-foto">
+          <div class="foto-kosong">[Foto program Seni]</div>
+          <svg class="cincin" viewBox="0 0 150 150" aria-hidden="true">
+            <defs><path id="lingkar4" d="M75 75 m-58 0 a58 58 0 1 1 116 0 a58 58 0 1 1 -116 0"/></defs>
+            <circle cx="75" cy="75" r="74" class="cincin-latar"/>
+            <text class="cincin-teks"><textPath href="#lingkar4">PROGRAM UNGGULAN • SMPN 2 JULOK •</textPath></text>
+            <text x="75" y="88" text-anchor="middle" class="cincin-no">04</text>
+          </svg>
+        </div>
+        <div class="kartu-prog-teks">
+          <span class="kartu-prog-label">Program 04 dari 04</span>
+          <h2>Seni &amp; Kreativitas</h2>
+          <p>Mengembangkan kreativitas siswa lewat musik, menggambar, dan kerajinan tangan.</p>
+          <ul class="centang">
+            <li>[Kegiatan 1]</li>
+            <li>[Kegiatan 2]</li>
+            <li>[Kegiatan 3]</li>
+          </ul>
+          <div class="kartu-prog-info">
+            <span><small>Jadwal</small><strong>[Hari, jam]</strong></span>
+            <span><small>Pembina</small><strong>[Nama pembina]</strong></span>
+          </div>
+          <a href="program-seni.html" class="kartu-prog-tautan">Lihat detail program →</a>
+        </div>
+      </article>
+
     </div>
   </div>
+</section>
+
+  </main>
+
+  <footer class="kaki">
+  <div class="wadah kaki-isi">
+    <div>
+      <div class="kaki-identitas">
+        <img src="img/logo.jpeg" alt="" class="logo">
+        <strong>SMP Negeri 2 Julok</strong>
+      </div>
+      <p>Religius dan berkualitas.</p>
+    </div>
+
+    <div>
+      <h4>Alamat</h4>
+      <p>Jl. Medan – Banda Aceh, Desa Alue Cek Doy, Kec. Julok, Kab. Aceh Timur, Aceh 24457</p>
+    </div>
+
+    <div>
+      <h4>Kontak</h4>
+      <p>
+        <a href="mailto:smp2julok@gmail.com">smp2julok@gmail.com</a><br>
+        +62 823-7263-8752
+      </p>
+    </div>
+
+    <div>
+      <h4>Tautan</h4>
+      <ul class="kaki-menu">
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="program.html">Program</a></li>
+        <li><a href="guru.html">Guru &amp; Staf</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="alumni.html">Alumni</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wadah kaki-bawah">
+    © 2026 SMP Negeri 2 Julok · NPSN 10101923
+  </div>
+</footer>
 <a href="#" class="tombol-atas" aria-label="Kembali ke atas">
   <svg viewBox="0 0 24 24" width="24" height="24">
     <path d="M6 20l6-5 6 5M6 15l6-5 6 5M6 10l6-5 6 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>
 </a>
-  <a href="https://wa.me/6280000000000" class="tombol-wa" target="_blank" rel="noopener" aria-label="Chat WhatsApp sekolah">💬</a>
-  <p class="hak-cipta">&copy; 2026 SMP Negeri 2 Julok</p>
-</footer>
-
-  <script src="js/menu.js"></script>
-
+<a href="https://wa.me/6282372638752?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20tentang%20SMP%20Negeri%202%20Julok." class="tombol-wa" target="_blank" rel="noopener" aria-label="Chat WhatsApp sekolah">
+  <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M9.2 7.5h1.6l.9 2.2-1.1.8a6 6 0 0 0 2.9 2.9l.8-1.1 2.2.9v1.6a1.2 1.2 0 0 1-1.3 1.2A8.2 8.2 0 0 1 8 8.8a1.2 1.2 0 0 1 1.2-1.3z" fill="currentColor"/>
+  </svg>
+</a>
+<script src="js/menu.js"></script>
 </body>
 </html>

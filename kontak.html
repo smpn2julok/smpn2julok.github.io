@@ -3,95 +3,187 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Profil - SMP Negeri 2 Julok</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <title>Kontak &amp; PPDB - SMP Negeri 2 Julok</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
- 
-  <header>
-  <div class="identitas">
-    <img src="img/logo.jpeg" alt="Logo SMP Negeri 2 Julok" class="logo">
-    <div>
-      <h1>SMP Negeri 2 Julok</h1>
-      <p>Kabupaten Aceh Timur, Aceh</p>
-    </div>
+
+ <header class="kepala">
+  <div class="wadah kepala-isi">
+    <a href="index.html" class="identitas">
+      <img src="img/logo.jpeg" alt="Logo SMP Negeri 2 Julok" class="logo">
+      <span class="identitas-teks">
+        <strong>SMP Negeri 2 Julok</strong>
+        <small>Kabupaten Aceh Timur</small>
+      </span>
+    </a>
+
+    <button class="tombol-menu" aria-label="Buka menu">☰</button>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="program.html">Program</a></li>
+        <li><a href="guru.html">Guru &amp; Staf</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="alumni.html">Alumni</a></li>
+        <li><a href="kontak.html" class="aktif">Kontak</a></li>
+      </ul>
+    </nav>
   </div>
-  <button class="tombol-menu" aria-label="Buka menu">☰</button>
-  <nav>
-    <ul>
-      <li><a href="index.html">Beranda</a></li>
-      <li><a href="program.html">Program</a></li>
-      <li><a href="guru.html">Guru & Staf</a></li>
-      <li><a href="kegiatan.html">Kegiatan</a></li>
-      <li><a href="kontak.html" class="aktif">Kontak & PPDB</a></li>
-    </ul>
-  </nav>
-</header>       
+</header>
 
   <main>
-  <section>
-    <h2>Kontak Sekolah</h2>
-    <address>
-      <p><strong>Alamat:</strong> Jl. Medan - Banda Aceh, Desa Alue Cek Doy, Kec. Julok, Kab. Aceh Timur, Aceh</p>
-      <p><strong>Telepon/WA:</strong> <a href="tel:+6280000000000">0800-0000-0000</a></p>
-      <p><strong>Email:</strong> <a href="mailto:smp2julok@gmail.com">smp2julok@gmail.com</a></p>
-    </address>
-  </section>
 
-  <section>
-    <h2>Lokasi</h2>
+<section class="banner">
+  <div class="banner-isi">
+    <span class="jejak">Beranda / Kontak</span>
+    <h1>Kontak &amp; PPDB</h1>
+    <p>Hubungi kami atau datang langsung ke sekolah.</p>
+  </div>
+</section>
+
+<!-- KONTAK + PETA -->
+<section class="kontak-bagian">
+  <div class="wadah kontak-isi">
+    <div class="kontak-kiri">
+      <span class="label">Hubungi Kami</span>
+      <h2 class="judul-bagian">Kami siap membantu</h2>
+
+      <div class="daftar-kontak">
+        <div class="item-kontak">
+          <span class="ikon-kontak"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12zM12 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></svg></span>
+          <span><small>Alamat</small><strong>Jl. Medan – Banda Aceh, Desa Alue Cek Doy, Kec. Julok, Kab. Aceh Timur, Aceh 24457</strong></span>
+        </div>
+        <a href="mailto:smp2julok@gmail.com" class="item-kontak">
+          <span class="ikon-kontak"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg></span>
+          <span><small>Email</small><strong>smp2julok@gmail.com</strong></span>
+        </a>
+        <a href="https://wa.me/6282372638752?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20tentang%20SMP%20Negeri%202%20Julok." class="item-kontak" target="_blank" rel="noopener">
+          <span class="ikon-kontak"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+          <span><small>Telepon / WhatsApp</small><strong>+62 823-7263-8752</strong></span>
+        </a>
+        <div class="item-kontak">
+          <span class="ikon-kontak"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v5l3 3M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></svg></span>
+          <span><small>Jam layanan</small><strong>[Senin–Sabtu, 07.30–14.00]</strong></span>
+        </div>
+      </div>
+
+      <a href="https://wa.me/6282372638752?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20tentang%20SMP%20Negeri%202%20Julok." class="tombol tombol-biru" target="_blank" rel="noopener" style="margin-top: 28px;">Chat WhatsApp sekolah</a>
+    </div>
+
     <div class="peta">
-      <iframe src="https://maps.google.com/maps?q=5.0576,97.5881&z=15&output=embed" loading="lazy"></iframe>
-    </div>
-  </section>
-
-  <section>
-    <h2>Info PPDB</h2>
-    <p>Penerimaan Peserta Didik Baru tahun ajaran 2027/2028.</p>
-    <h3>Syarat Pendaftaran</h3>
-    <ol>
-      <li>Fotokopi ijazah/SKL SD</li>
-      <li>Fotokopi Kartu Keluarga</li>
-      <li>Pas foto 3x4</li>
-    </ol>
-    <h3>Jadwal</h3>
-    <p>(isi nanti)</p>
-  </section>
-</main>
-
-<footer>
-  <div class="footer-isi">
-    <div>
-      <h3>SMP Negeri 2 Julok</h3>
-      <p>Jl. Medan - Banda Aceh, Desa Alue Cek Doy, Kec. Julok, Kab. Aceh Timur, Aceh</p>
-    </div>
-
-    <div>
-      <h3>Menu Cepat</h3>
-      <ul>
-        <li><a href="profil.html">Profil Sekolah</a></li>
-        <li><a href="program.html">Program Unggulan</a></li>
-        <li><a href="kontak.html">Info PPDB</a></li>
-      </ul>
-    </div>
-
-    <div>
-      <h3>Kontak</h3>
-      <p>Email: <a href="mailto:smp2julok@gmail.com">smp2julok@gmail.com</a></p>
-      <p>Telepon: (isi nanti)</p>
+      <iframe src="https://maps.google.com/maps?q=5.0576,97.5881&z=15&output=embed" title="Peta lokasi SMP Negeri 2 Julok" loading="lazy"></iframe>
     </div>
   </div>
+</section>
+
+<!-- PPDB -->
+<section class="ppdb-bagian" id="ppdb">
+  <div class="wadah">
+    <div class="kepala-bagian">
+      <div>
+        <span class="label">PPDB</span>
+        <h2 class="judul-bagian">Penerimaan peserta didik baru</h2>
+      </div>
+      <span class="lencana-ppdb">Pendaftaran langsung di sekolah</span>
+    </div>
+
+    <!-- jadwal: garis tahapan -->
+    <ol class="tahapan">
+      <li><span class="tahap-titik">1</span><strong>Pendaftaran dibuka</strong><small>[Tanggal]</small></li>
+      <li><span class="tahap-titik">2</span><strong>Penyerahan berkas</strong><small>[Tanggal]</small></li>
+      <li><span class="tahap-titik">3</span><strong>Pengumuman hasil</strong><small>[Tanggal]</small></li>
+      <li><span class="tahap-titik">4</span><strong>Daftar ulang</strong><small>[Tanggal]</small></li>
+    </ol>
+
+    <div class="ppdb-isi">
+      <!-- syarat -->
+      <div class="kotak-syarat">
+        <h3>Syarat pendaftaran</h3>
+        <ul class="centang">
+          <li>[Syarat ke-1]</li>
+          <li>[Syarat ke-2]</li>
+          <li>[Syarat ke-3]</li>
+          <li>[Syarat ke-4]</li>
+          <li>[Syarat ke-5]</li>
+        </ul>
+      </div>
+
+      <!-- tanya jawab -->
+      <div class="tanya-jawab">
+        <h3>Tanya jawab</h3>
+        <details class="tanya">
+          <summary>[Pertanyaan ke-1, misalnya: apakah ada biaya pendaftaran?]</summary>
+          <p>[Jawaban ke-1]</p>
+        </details>
+        <details class="tanya">
+          <summary>[Pertanyaan ke-2, misalnya: berapa kuota siswa baru?]</summary>
+          <p>[Jawaban ke-2]</p>
+        </details>
+        <details class="tanya">
+          <summary>[Pertanyaan ke-3, misalnya: apakah bisa mendaftar online?]</summary>
+          <p>[Jawaban ke-3]</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+  </main>
+
+  <footer class="kaki">
+  <div class="wadah kaki-isi">
+    <div>
+      <div class="kaki-identitas">
+        <img src="img/logo.jpeg" alt="" class="logo">
+        <strong>SMP Negeri 2 Julok</strong>
+      </div>
+      <p>Religius dan berkualitas.</p>
+    </div>
+
+    <div>
+      <h4>Alamat</h4>
+      <p>Jl. Medan – Banda Aceh, Desa Alue Cek Doy, Kec. Julok, Kab. Aceh Timur, Aceh 24457</p>
+    </div>
+
+    <div>
+      <h4>Kontak</h4>
+      <p>
+        <a href="mailto:smp2julok@gmail.com">smp2julok@gmail.com</a><br>
+        +62 823-7263-8752
+      </p>
+    </div>
+
+    <div>
+      <h4>Tautan</h4>
+      <ul class="kaki-menu">
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="program.html">Program</a></li>
+        <li><a href="guru.html">Guru &amp; Staf</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="alumni.html">Alumni</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wadah kaki-bawah">
+    © 2026 SMP Negeri 2 Julok · NPSN 10101923
+  </div>
+</footer>
 <a href="#" class="tombol-atas" aria-label="Kembali ke atas">
   <svg viewBox="0 0 24 24" width="24" height="24">
     <path d="M6 20l6-5 6 5M6 15l6-5 6 5M6 10l6-5 6 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>
 </a>
-  <a href="https://wa.me/6280000000000" class="tombol-wa" target="_blank" rel="noopener" aria-label="Chat WhatsApp sekolah">💬</a>
-  <p class="hak-cipta">&copy; 2026 SMP Negeri 2 Julok</p>
-</footer>
-
+<a href="https://wa.me/6282372638752?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20tentang%20SMP%20Negeri%202%20Julok." class="tombol-wa" target="_blank" rel="noopener" aria-label="Chat WhatsApp sekolah">
+  <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M9.2 7.5h1.6l.9 2.2-1.1.8a6 6 0 0 0 2.9 2.9l.8-1.1 2.2.9v1.6a1.2 1.2 0 0 1-1.3 1.2A8.2 8.2 0 0 1 8 8.8a1.2 1.2 0 0 1 1.2-1.3z" fill="currentColor"/>
+  </svg>
+</a>
 <script src="js/menu.js"></script>
-
 </body>
 </html>

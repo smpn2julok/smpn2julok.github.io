@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prestasi - SMP Negeri 2 Julok</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Gaya khusus halaman prestasi (kartu juara kelas & foto piala) -->
+  <style>
+    /* menyembunyikan baris yang tidak cocok saat tombol saring ditekan */
+    .sembunyi { display: none !important; }
+
+    .prestasi-periode { color: #0b4f8a; font-weight: 600; margin-bottom: 1rem; }
+    .grid-prestasi { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+    .kartu-prestasi { background: #fff; border: 1px solid #dfe8f3; border-radius: 12px; padding: 1.2rem; }
+    .kartu-prestasi h3 { font-family: 'DM Serif Display', serif; color: #0a1f3c; margin: .6rem 0 .2rem; }
+    .kartu-prestasi p { color: #6b7a90; margin: 0; }
+    .lencana { display: inline-block; padding: .25rem .7rem; border-radius: 999px; font-size: .8rem; font-weight: 700; }
+    .lencana.emas { background: #fdf3d0; color: #8a6a00; }
+    .lencana.perak { background: #eceff3; color: #555f6d; }
+    .lencana.perunggu { background: #f6e3d6; color: #8a4b22; }
+
+    .foto-piala-bagian { padding: 4rem 0; }
+    .saring-tahun { display: flex; gap: .5rem; flex-wrap: wrap; margin: 1rem 0 1.5rem; }
+    .tombol-tahun { border: 1px solid #0b4f8a; background: #fff; color: #0b4f8a; padding: .4rem 1rem; border-radius: 999px; cursor: pointer; font-family: inherit; font-weight: 600; }
+    .tombol-tahun.aktif { background: #0b4f8a; color: #fff; }
+    .grid-lomba { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.2rem; }
+    .kartu-lomba { background: #fff; border: 1px solid #dfe8f3; border-radius: 12px; overflow: hidden; }
+    .kartu-lomba img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+    .isi-lomba { padding: 1rem; }
+    .isi-lomba h3 { font-family: 'DM Serif Display', serif; color: #0a1f3c; margin: .5rem 0 .2rem; font-size: 1.15rem; }
+    .isi-lomba p { color: #6b7a90; margin: 0; font-size: .9rem; }
+  </style>
+</head>
+<body>
+
+ <header class="kepala">
+  <div class="wadah kepala-isi">
+    <a href="index.html" class="identitas">
+      <img src="img/logo.jpeg" alt="Logo SMP Negeri 2 Julok" class="logo">
+      <span class="identitas-teks">
+        <strong>SMP Negeri 2 Julok</strong>
+        <small>Kabupaten Aceh Timur</small>
+      </span>
+    </a>
+
+    <button class="tombol-menu" aria-label="Buka menu">☰</button>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="program.html">Program</a></li>
+        <li><a href="guru.html">Guru &amp; Staf</a></li>
+        <li><a href="kegiatan.html" class="aktif">Kegiatan</a></li>
+        <li><a href="alumni.html">Alumni</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <main>
+
+<!-- JUDUL: gelap dengan angka (jumlah prestasi lomba 2023-2026) -->
+<section class="banner">
+  <div class="banner-isi banner-prestasi">
+    <svg class="piala-latar" width="260" height="325" viewBox="0 0 40 50" fill="#ffffff" aria-hidden="true"><path d="M10 4h20v10a10 10 0 0 1-20 0zM10 7H4v4a7 7 0 0 0 7 7M30 7h6v4a7 7 0 0 1-7 7"/><rect x="17" y="24" width="6" height="10"/><rect x="11" y="34" width="18" height="5" rx="1"/><rect x="8" y="40" width="24" height="6" rx="1"/></svg>
+    <span class="jejak">Beranda / Kegiatan / Prestasi</span>
+    <h1>Prestasi Sekolah</h1>
+    <p>Kebanggaan yang diraih siswa dan sekolah dari berbagai lomba.</p>
+    <div class="angka-prestasi">
+      <span><strong data-angka="5">5</strong><small>Juara 1</small></span>
+      <span><strong data-angka="7">7</strong><small>Juara 2</small></span>
+      <span><strong data-angka="9">9</strong><small>Juara 3</small></span>
+      <span><strong data-angka="21">21</strong><small>Total prestasi</small></span>
+    </div>
+  </div>
+</section>
+
+<!-- PRESTASI UNGGULAN: kartu berkilau -->
+<section class="unggulan-bagian">
+  <div class="wadah">
+    <span class="label">Paling Membanggakan</span>
+    <h2 class="judul-bagian">Prestasi unggulan</h2>
+    <div class="kisi-unggulan">
+      <div class="kilau kilau-gelap">
+        <div class="kilau-atas">
+          <svg width="48" height="60" viewBox="0 0 40 50" fill="#ffffff" aria-hidden="true"><path d="M10 4h20v10a10 10 0 0 1-20 0zM10 7H4v4a7 7 0 0 0 7 7M30 7h6v4a7 7 0 0 1-7 7"/><rect x="17" y="24" width="6" height="10"/><rect x="11" y="34" width="18" height="5" rx="1"/><rect x="8" y="40" width="24" height="6" rx="1"/></svg>
+          <span class="tingkat">Se-Kecamatan Julok</span>
+        </div>
+        <span class="juara">Juara 1</span>
+        <strong>Lompat Goni Putri</strong>
+        <small>Tingkat SMP/MTs · 2026</small>
+      </div>
+      <div class="kilau kilau-biru">
+        <div class="kilau-atas">
+          <svg width="48" height="60" viewBox="0 0 40 50" fill="#ffffff" aria-hidden="true"><path d="M10 4h20v10a10 10 0 0 1-20 0zM10 7H4v4a7 7 0 0 0 7 7M30 7h6v4a7 7 0 0 1-7 7"/><rect x="17" y="24" width="6" height="10"/><rect x="11" y="34" width="18" height="5" rx="1"/><rect x="8" y="40" width="24" height="6" rx="1"/></svg>
+          <span class="tingkat">Se-Kecamatan Julok</span>
+        </div>
+        <span class="juara">Juara 1</span>
+        <strong>Bawa Bola Keseimbangan Putri</strong>
+        <small>Tingkat SMP/MTs · 2026</small>
+      </div>
+      <div class="kilau kilau-terang">
+        <div class="kilau-atas">
+          <svg width="48" height="60" viewBox="0 0 40 50" fill="#ffffff" aria-hidden="true"><path d="M10 4h20v10a10 10 0 0 1-20 0zM10 7H4v4a7 7 0 0 0 7 7M30 7h6v4a7 7 0 0 1-7 7"/><rect x="17" y="24" width="6" height="10"/><rect x="11" y="34" width="18" height="5" rx="1"/><rect x="8" y="40" width="24" height="6" rx="1"/></svg>
+          <span class="tingkat">O2SN</span>
+        </div>
+        <span class="juara">Juara 2</span>
+        <strong>Atletik O2SN</strong>
+        <small>Tingkat SMP · 2024</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEMARI PIALA -->
+<section class="lemari-bagian">
+  <div class="wadah">
+    <div class="tengah">
+      <span class="label">Lemari Piala</span>
+      <h2 class="judul-bagian">Piala di sekolah kami</h2>
+      <p class="pengantar">Arahkan kursor ke piala untuk melihat lombanya.</p>
+    </div>
+
+    <div class="lemari">
+      <div class="rak">
+        <div class="piala"><svg width="46" height="58" viewBox="0 0 40 50" fill="#0b4f8a"><path d="M10 4h20v10a10 10 0 0 1-20 0zM10 7H4v4a7 7 0 0 0 7 7M30 7h6v4a7 7 0 0 1-7 7"/><rect x="17" y="24" width="6" height="10"/><rect x="11" y="34" width="18" height="5" rx="1"/><rect x="8" y="40" width="24" height="6" rx="1"/></svg><span>Juara 1 Lompat Goni Putri, 2026</span></div>
+        <div class="piala"><svg width="36" height="45" viewBox="0 0 40 50" fill="#9cb7d6"><path d="M10 4h20v10a10 10 0 0 1-20 0zM10 7H4v4a7 7 0 0 0 7 7M30 7h6v4a7 7 0 0 1-7 7"/><rect x="17" y="24" width="6" height="10"/><rect x="11" y="34" width="18" height="5" rx="1"/><rect x="8" y="40" width="24" height="6" rx="1"/></svg><span>Juara 2 Sepak Penalti, 2026</span></div>
+        <div class="piala"><svg width="54" height="68" viewBox="0 0 40 50" fill="#0a1f3c"><path d="M10 4h20v10a10 10 0 0 1-20 0zM10 7H4v4a7 7 0 0 0 7 7M30 7h6v4a7 7 0 0 1-7 7"/><rect x="17" y="24" width="6" height="10"/><rect x="11" y="34" width="18" height="5" rx="1"/><rect x="8" y="40" width="24" height="6" rx="1"/></svg><span>Juara 1 Bawa Bola Keseimbangan Putri, 2026</span></div>
+        <div class="piala"><svg width="40" height="50" viewBox="0 0 40 50" fill="#3f78b5"><path d="M10 4h20v10a10 10 0 0 1-20 0zM10 7H4v4a7 7 0 0 0 7 7M30 7h6v4a7 7 0 0 1-7 7"/><rect x="17" y="24" width="6" height="10"/><rect x="11" y="34" width="18" height="5" rx="1"/><rect x="8" y="40" width="24" height="6" rx="1"/></svg><span>Juara 1 Lari Goni Putri, 2025</span></div>
+      </div>
+      <div class="papan-rak"></div>
+
+      <div class="rak">
+        <div class="piala"><svg width="40" height="50" viewBox="0 0 40 50" fill="#3f78b5"><path d="M10 4h20v10a10 10 0 0 1-20 0zM10 7H4v4a7 7 0 0 0 7 7M30 7h6v4a7 7 0 0 1-7 7"/><rect x="17" y="24" width="6" height="10"/><rect x="11" y="34" width="18" height="5" rx="1"/><rect x="8" y="40" width="24" height="6" rx="1"/></svg><span>Juara 1 Bakiak Putri, 2024</span></div>
+        <div class="piala"><svg width="50" height="62" viewBox="0 0 40 50" fill="#0b4f8a"><path d="M10 4h20v10a10 10 0 0 1-20 0zM10 7H4v4a7 7 0 0 0 7 7M30 7h6v4a7 7 0 0 1-7 7"/><rect x="17" y="24" width="6" height="10"/><rect x="11" y="34" width="18" height="5" rx="1"/><rect x="8" y="40" width="24" height="6" rx="1"/></svg><span>Juara 2 Atletik O2SN, 2024</span></div>
+        <div class="piala"><svg width="34" height="42" viewBox="0 0 40 50" fill="#9cb7d6"><path d="M10 4h20v10a10 10 0 0 1-20 0zM10 7H4v4a7 7 0 0 0 7 7M30 7h6v4a7 7 0 0 1-7 7"/><rect x="17" y="24" width="6" height="10"/><rect x="11" y="34" width="18" height="5" rx="1"/><rect x="8" y="40" width="24" height="6" rx="1"/></svg><span>Juara 1 Engrang, 2023</span></div>
+      </div>
+      <div class="papan-rak"></div>
+    </div>
+  </div>
+</section>
+
+<!-- DAFTAR SEMUA -->
+<section class="daftar-prestasi-bagian">
+  <div class="wadah">
+    <div class="kepala-bagian">
+      <div>
+        <span class="label">Daftar Lengkap</span>
+        <h2 class="judul-bagian">Semua prestasi</h2>
+      </div>
+      <div class="saring">
+        <button class="saring-tombol aktif" data-saring="semua">Semua</button>
+        <button class="saring-tombol" data-saring="permainan">Lomba Permainan</button>
+        <button class="saring-tombol" data-saring="olahraga">Olahraga</button>
+        <button class="saring-tombol" data-saring="seni">Seni</button>
+      </div>
+    </div>
+
+    <div class="tabel-prestasi">
+      <!-- 2026 -->
+      <div class="baris-prestasi" data-kategori="seni"><span class="tahun-kecil">2026</span><span><strong>Karnaval HUT RI (18 Agustus)</strong><small>Se-Kecamatan Julok</small></span><span class="bidang-label">Seni</span><strong>Juara 3 · Kec.</strong></div>
+      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2026</span><span><strong>Lompat Goni Putri</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 1 · Kec.</strong></div>
+      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2026</span><span><strong>Bawa Bola Keseimbangan Putri</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 1 · Kec.</strong></div>
+      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2026</span><span><strong>Bawa Bola Keseimbangan Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 3 · Kec.</strong></div>
+      <div class="baris-prestasi" data-kategori="olahraga"><span class="tahun-kecil">2026</span><span><strong>Sepak Penalti</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Olahraga</span><strong>Juara 2 · Kec.</strong></div>
+
+      <!-- 2025 -->
+      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2025</span><span><strong>Engrang</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 2 · Kec.</strong></div>
+      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2025</span><span><strong>Lari Goni Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 2 · Kec.</strong></div>
+      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2025</span><span><strong>Lari Goni Putri</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 1 · Kec.</strong></div>
+      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2025</span><span><strong>Tarik Tambang Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 3 · Kec.</strong></div>
+      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2025</span><span><strong>Bakiak Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 2 · Kec.</strong></div>
+      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2025</span><span><strong>Bakiak Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 3 · Kec.</strong></div>
+
+      <!-- 2024 -->
+      <div class="baris-prestasi" data-kategori="olahraga"><span class="tahun-kecil">2024</span><span><strong>Atletik O2SN</strong><small>Tingkat SMP</small></span><span class="bidang-label">Olahraga</span><strong>Juara 2 · O2SN</strong></div>
+      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2024</span><span><strong>Lari Goni Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 3 · Kec.</strong></div>
+      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2024</span><span><strong>Bakiak Putri</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 1 · Kec.</strong></div>
+      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2024</span><span><strong>Bakiak Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 3 · Kec.</strong></div>
+      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2024</span><span><strong>Engrang Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 2 · Kec.</strong></div>
+      <div class="baris-prestasi" data-kategori="seni"><span class="tahun-kecil">2024</span><span><strong>Karnaval</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Seni</span><strong>Juara 3 · Kec.</strong></div>
+
+      <!-- 2023 -->
+      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2023</span><span><strong>Engrang</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 1 · Kec.</strong></div>
+      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2023</span><span><strong>Bakiak</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 2 · Kec.</strong></div>
+      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2023</span><span><strong>Lari Goni Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 3 · Kec.</strong></div>
+      <div class="baris-prestasi" data-kategori="seni"><span class="tahun-kecil">2023</span><span><strong>Karnaval</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Seni</span><strong>Juara 3 · Kec.</strong></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOTO PIALA (dibuat otomatis oleh js/prestasi.js) -->
+<section class="foto-piala-bagian">
+  <div class="wadah">
+    <span class="label">Dokumentasi</span>
+    <h2 class="judul-bagian">Foto piala</h2>
+    <div id="saring-tahun" class="saring-tahun"></div>
+    <div id="daftar-lomba" class="grid-lomba"></div>
+  </div>
+</section>
+
+<!-- SISWA BERPRESTASI AKADEMIK (dibuat otomatis oleh js/prestasi.js) -->
+<section class="bintang-bagian">
+  <div class="wadah">
+    <span class="label">Bintang Sekolah</span>
+    <h2 class="judul-bagian">Siswa berprestasi akademik</h2>
+    <div id="daftar-prestasi" class="grid-prestasi"></div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="kaki">
+  <div class="wadah kaki-isi">
+    <div>
+      <div class="kaki-identitas">
+        <img src="img/logo.jpeg" alt="" class="logo">
+        <strong>SMP Negeri 2 Julok</strong>
+      </div>
+      <p>Religius dan berkualitas.</p>
+    </div>
+
+    <div>
+      <h4>Alamat</h4>
+      <p>Jl. Medan – Banda Aceh, Desa Alue Cek Doy, Kec. Julok, Kab. Aceh Timur, Aceh 24457</p>
+    </div>
+
+    <div>
+      <h4>Kontak</h4>
+      <p>
+        <a href="mailto:smp2julok@gmail.com">smp2julok@gmail.com</a><br>
+        +62 823-7263-8752
+      </p>
+    </div>
+
+    <div>
+      <h4>Tautan</h4>
+      <ul class="kaki-menu">
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="program.html">Program</a></li>
+        <li><a href="guru.html">Guru &amp; Staf</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="alumni.html">Alumni</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wadah kaki-bawah">
+    © 2026 SMP Negeri 2 Julok · NPSN 10101923
+  </div>
+</footer>
+<a href="#" class="tombol-atas" aria-label="Kembali ke atas">
+  <svg viewBox="0 0 24 24" width="24" height="24">
+    <path d="M6 20l6-5 6 5M6 15l6-5 6 5M6 10l6-5 6 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</a>
+<a href="https://wa.me/6282372638752?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20tentang%20SMP%20Negeri%202%20Julok." class="tombol-wa" target="_blank" rel="noopener" aria-label="Chat WhatsApp sekolah">
+  <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M9.2 7.5h1.6l.9 2.2-1.1.8a6 6 0 0 0 2.9 2.9l.8-1.1 2.2.9v1.6a1.2 1.2 0 0 1-1.3 1.2A8.2 8.2 0 0 1 8 8.8a1.2 1.2 0 0 1 1.2-1.3z" fill="currentColor"/>
+  </svg>
+</a>
+<script src="js/prestasi.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/kegiatan.js"></script>
+</body>
+</html>

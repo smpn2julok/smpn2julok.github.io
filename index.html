@@ -4,132 +4,437 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SMP Negeri 2 Julok</title>
-  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+  if (sessionStorage.getItem('introSudah')) {
+    document.documentElement.classList.add('tanpa-intro');
+  } else {
+    sessionStorage.setItem('introSudah', 'ya');
+  }
+</script>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <header>
-  <div class="identitas">
-    <img src="img/logo.jpeg" alt="Logo SMP Negeri 2 Julok" class="logo">
-    <div>
-      <h1>SMP Negeri 2 Julok</h1>
-      <p>Kabupaten Aceh Timur, Aceh</p>
-    </div>
+ <div class="tirai" aria-hidden="true">
+  <img src="img/logo.jpeg" alt="">
+  <div class="tirai-nama">
+    <span style="animation-delay: 0.40s">SMP</span>
+    <span style="animation-delay: 0.48s">Negeri</span>
+    <span style="animation-delay: 0.56s">2</span>
+    <span style="animation-delay: 0.64s">Julok</span>
   </div>
-  <button class="tombol-menu" aria-label="Buka menu">☰</button>
-  <nav>
-    <ul>
-      <li><a href="index.html" class="aktif">Beranda</a></li>
-      <li><a href="program.html">Program</a></li>
-      <li><a href="guru.html">Guru & Staf</a></li>
-      <li><a href="kegiatan.html">Kegiatan</a></li>
-      <li><a href="kontak.html">Kontak & PPDB</a></li>
-    </ul>
-  </nav>
+  <div class="tirai-garis"></div>
+  <small>Religius dan berkualitas</small>
+</div>
+
+ <header class="kepala">
+  <div class="wadah kepala-isi">
+    <a href="index.html" class="identitas">
+      <img src="img/logo.jpeg" alt="Logo SMP Negeri 2 Julok" class="logo">
+      <span class="identitas-teks">
+        <strong>SMP Negeri 2 Julok</strong>
+        <small>Kabupaten Aceh Timur</small>
+      </span>
+    </a>
+
+    <button class="tombol-menu" aria-label="Buka menu">☰</button>
+
+    <nav>
+      <ul>
+        <li><a href="index.html" class="aktif">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="program.html">Program</a></li>
+        <li><a href="guru.html">Guru &amp; Staf</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="alumni.html">Alumni</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
   <main>
     <section class="hero">
-  <h2>Selamat Datang di SMP Negeri 2 Julok</h2>
-  <p>"Terwujudnya peserta didik yang religius dan berkualitas"</p>
-  <a href="profil.html" class="tombol">Lihat Profil Sekolah</a>
+  <div class="hero-bingkai">
+    <div class="hero-foto"></div>
+
+    <div class="hero-teks">
+      <span class="label label-terang muncul d1">Selamat datang</span>
+      <h1>
+  <span class="kata-baris"><span class="kata" style="animation-delay: calc(2.60s + var(--geser-waktu))">Membentuk</span></span>
+  <span class="kata-baris"><span class="kata" style="animation-delay: calc(2.69s + var(--geser-waktu))">generasi</span></span>
+  <span class="kata-baris"><span class="kata" style="animation-delay: calc(2.78s + var(--geser-waktu))">yang</span></span>
+  <span class="kata-baris"><span class="kata" style="animation-delay: calc(2.87s + var(--geser-waktu))">religius</span></span>
+  <span class="kata-baris"><span class="kata" style="animation-delay: calc(2.96s + var(--geser-waktu))">dan</span></span>
+  <span class="kata-baris"><span class="kata" style="animation-delay: calc(3.05s + var(--geser-waktu))">berkualitas.</span></span>
+      </h1>
+      <p class="muncul d3">Website resmi SMP Negeri 2 Julok, sekolah menengah pertama negeri di Kecamatan Julok, Aceh Timur.</p>
+
+      <div class="hero-tombol muncul d4">
+        <a href="profil.html" class="tombol tombol-putih">Profil Sekolah</a>
+        <a href="kontak.html" class="tombol tombol-garis">Hubungi Kami</a>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="angka-sekolah">
-  <div class="kotak-angka">
-    <strong>000</strong>
-    <span>Siswa</span>
-  </div>
-  <div class="kotak-angka">
-    <strong>00</strong>
-    <span>Guru & Staf</span>
-  </div>
-  <div class="kotak-angka">
-    <strong>00</strong>
-    <span>Rombel</span>
-  </div>
-  <div class="kotak-angka">
-    <strong>0000</strong>
-    <span>Tahun Berdiri</span>
+<section class="akses">
+  <a href="profil.html" class="akses-item">
+    <span class="akses-ikon">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg>
+    </span>
+    <span>
+      <strong>Profil Sekolah</strong>
+      <small>Visi, misi, dan identitas</small>
+    </span>
+  </a>
+
+  <a href="guru.html" class="akses-item">
+    <span class="akses-ikon">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-8 0v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8"/></svg>
+    </span>
+    <span>
+      <strong>Guru &amp; Staf</strong>
+      <small>Pendidik dan tenaga kependidikan</small>
+    </span>
+  </a>
+
+  <a href="kontak.html#ppdb" class="akses-item">
+    <span class="akses-ikon">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h6M9 16h6M6 3h9l4 4v14H6z"/></svg>
+    </span>
+    <span>
+      <strong>Info PPDB</strong>
+      <small>Syarat dan jadwal pendaftaran</small>
+    </span>
+  </a>
+
+  <a href="kontak.html" class="akses-item">
+    <span class="akses-ikon">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12zM12 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></svg>
+    </span>
+    <span>
+      <strong>Kontak</strong>
+      <small>Alamat, email, dan peta</small>
+    </span>
+  </a>
+</section>
+
+<section class="sambutan">
+  <div class="wadah sambutan-isi">
+    <div class="sambutan-foto">
+      <div class="foto-kosong">[Foto Kepala Sekolah]</div>
+      <div class="hiasan-siku"></div>
+    </div>
+
+    <div class="sambutan-teks">
+      <span class="label">Sambutan Kepala Sekolah</span>
+      <p class="kutipan">“Kami berkomitmen mendidik siswa yang tidak hanya unggul dalam ilmu, tetapi juga mulia dalam akhlak.”</p>
+      <p>Assalamu'alaikum warahmatullahi wabarakatuh. Selamat datang di website resmi SMP Negeri 2 Julok. Melalui website ini, kami ingin berbagi informasi tentang sekolah kepada masyarakat…</p>
+
+      <div class="sambutan-kaki">
+        <span>
+          <strong>Sridawati, S.Pd</strong>
+          <small>Kepala SMP Negeri 2 Julok</small>
+        </span>
+        <a href="profil.html#sambutan" class="tautan-garis">Baca sambutan lengkap →</a>
+      </div>
+    </div>
   </div>
 </section>
 
-<section>
-  <h2 class="tengah">Program Unggulan</h2>
-  <div class="daftar-lambang">
-    <a href="program.html#tahfidz" class="lambang">
-  <div class="lambang-lingkaran">
-    <img src="img/program-tahfidz.png" alt="Ilustrasi Tahfidz Qur'an" class="lambang-gambar">
+<section class="riwayat">
+  <div class="wadah">
+    <span class="label">Sejarah Kepemimpinan</span>
+    <h2 class="judul-bagian">Kepala sekolah dari masa ke masa</h2>
   </div>
-  <div class="lambang-pita">Tahfidz Qur'an</div>
-</a>
 
-<a href="program.html#pramuka" class="lambang">
-  <div class="lambang-lingkaran">
-    <img src="img/program-pramuka.png" alt="Ilustrasi Pramuka" class="lambang-gambar">
+  <div class="pita-luar">
+    <div class="pita-kepsek">
+      <!-- SALINAN PERTAMA -->
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-1</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-2</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-3</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-4</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-5</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-6</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-7</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-8</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-9</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-10</small></div>
+      <div class="kepsek sekarang"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–sekarang</span><strong>Sridawati</strong><small>Kepala sekolah ke-11</small></div>
+
+      <!-- SALINAN KEDUA: sama persis dengan yang di atas -->
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-1</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-2</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-3</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-4</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-5</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-6</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-7</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-8</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-9</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-10</small></div>
+      <div class="kepsek sekarang"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–sekarang</span><strong>Sridawati</strong><small>Kepala sekolah ke-11</small></div>
+
+    </div>
   </div>
-  <div class="lambang-pita">Pramuka</div>
-</a>
-
-<a href="program.html#olahraga" class="lambang">
-  <div class="lambang-lingkaran">
-    <img src="img/program-olahraga.png" alt="Ilustrasi Olahraga" class="lambang-gambar">
-  </div>
-  <div class="lambang-pita">Olahraga</div>
-</a>
-
-<a href="program.html#seni" class="lambang">
-  <div class="lambang-lingkaran">
-    <img src="img/program-seni.png" alt="Ilustrasi Seni dan Kreativitas" class="lambang-gambar">
-  </div>
-  <div class="lambang-pita">Seni &amp; Kreativitas</div>
-</a>
-
-  <p class="tengah">
-    <a href="program.html" class="tombol tombol-hijau">Lihat Detail Program</a>
-  </p>
 </section>
 
-    <section>
-      <h2>Berita Terbaru</h2>
-      <article>
-        <h3>Judul berita</h3>
-        <p>Isi singkat berita.</p>
-      </article>
-    </section>
+<section class="angka">
+  <div class="wadah angka-isi" data-bergantian>
+    <div class="angka-item">
+      <strong data-angka="220">220</strong>
+      <span>Peserta didik</span>
+    </div>
+    <div class="angka-item">
+      <strong data-angka="37">37</strong>
+      <span>Guru &amp; tenaga kependidikan</span>
+    </div>
+    <div class="angka-item">
+      <strong>B</strong>
+      <span>Akreditasi sekolah</span>
+    </div>
+    <div class="angka-item">
+      <strong data-angka="1998" data-mulai="1950">1998</strong>
+      <span>Mulai menerima siswa</span>
+    </div>
+  </div>
+</section>
+
+<section class="program">
+  <div class="wadah program-isi">
+
+    <!-- KIRI: BUKU -->
+    <div class="program-kiri">
+      <span class="label">Program Unggulan</span>
+      <h2 class="judul-bagian">Tumbuh lewat kegiatan yang bermakna.</h2>
+
+      <div class="buku" role="img" aria-label="Buku program unggulan yang halamannya dibalik sendiri">
+        <div class="buku-sampul"></div>
+
+        <div class="buku-dasar kiri">
+          <small>SMP Negeri 2 Julok</small>
+          <strong>Buku Program Unggulan</strong>
+          <span>Empat program yang menjadi kebanggaan sekolah.</span>
+        </div>
+
+        <div class="buku-dasar kanan">
+          <strong>Ingin tahu lebih banyak?</strong>
+          <span class="tombol-kecil">Lihat detail program →</span>
+        </div>
+
+        <div class="lembar lembar1">
+          <div class="muka-hal">
+            <span class="no">01</span>
+            <div><small>Program 01</small><strong>Tahfidz Qur'an</strong><p>Setoran hafalan dan muraja'ah bersama setiap pekan.</p></div>
+          </div>
+          <div class="balik-hal"><div class="foto-kosong">[Foto Tahfidz]</div></div>
+        </div>
+
+        <div class="lembar lembar2">
+          <div class="muka-hal">
+            <span class="no">02</span>
+            <div><small>Program 02</small><strong>Pramuka</strong><p>Latihan rutin, penjelajahan, dan perkemahan.</p></div>
+          </div>
+          <div class="balik-hal"><div class="foto-kosong">[Foto Pramuka]</div></div>
+        </div>
+
+        <div class="lembar lembar3">
+          <div class="muka-hal">
+            <span class="no">03</span>
+            <div><small>Program 03</small><strong>Olahraga</strong><p>Futsal, voli, bulu tangkis, dan atletik.</p></div>
+          </div>
+          <div class="balik-hal"><div class="foto-kosong">[Foto Olahraga]</div></div>
+        </div>
+
+        <div class="lembar lembar4">
+          <div class="muka-hal">
+            <span class="no">04</span>
+            <div><small>Program 04</small><strong>Seni &amp; Kreativitas</strong><p>Musik, menggambar, dan kerajinan tangan.</p></div>
+          </div>
+          <div class="balik-hal"><div class="foto-kosong">[Foto Seni]</div></div>
+        </div>
+
+        <div class="tulang"></div>
+      </div>
+    </div>
+
+    <!-- KANAN: DAFTAR PROGRAM -->
+    <div class="program-kanan" data-bergantian>
+      <a href="program-tahfidz.html" class="item-program">
+        <span class="no">01</span>
+        <span><strong>Tahfidz Qur'an</strong><small>Setoran hafalan dan muraja'ah bersama.</small></span>
+        <span class="panah">→</span>
+      </a>
+      <a href="program-pramuka.html" class="item-program">
+        <span class="no">02</span>
+        <span><strong>Pramuka</strong><small>Latihan rutin dan perkemahan.</small></span>
+        <span class="panah">→</span>
+      </a>
+      <a href="program-olahraga.html" class="item-program">
+        <span class="no">03</span>
+        <span><strong>Olahraga</strong><small>Futsal, voli, bulu tangkis, atletik.</small></span>
+        <span class="panah">→</span>
+      </a>
+      <a href="program-seni.html" class="item-program">
+        <span class="no">04</span>
+        <span><strong>Seni &amp; Kreativitas</strong><small>Musik, menggambar, dan kerajinan.</small></span>
+        <span class="panah">→</span>
+      </a>
+      <a href="program.html" class="tombol tombol-biru" style="margin-top: 28px;">Lihat semua program</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="berita">
+  <div class="wadah">
+    <div class="kepala-bagian">
+      <h2 class="judul-bagian">Berita sekolah</h2>
+      <a href="kegiatan.html" class="tautan-biru">Semua berita →</a>
+    </div>
+
+    <div class="berita-isi">
+      <!-- BERITA UTAMA -->
+      <a href="berita.html" class="berita-utama">
+        <div class="foto-kosong">[Foto berita utama]</div>
+        <div class="berita-teks">
+          <span class="berita-tag">Kegiatan · [Tanggal]</span>
+          <h3>[Judul berita utama]</h3>
+        </div>
+      </a>
+
+      <!-- BERITA KECIL -->
+      <div class="berita-daftar" data-bergantian>
+        <a href="berita.html" class="berita-kecil">
+          <div class="foto-kosong"></div>
+          <span>
+            <span class="berita-tag">Prestasi</span>
+            <strong>[Judul berita]</strong>
+            <small>[Tanggal]</small>
+          </span>
+        </a>
+        <a href="berita.html" class="berita-kecil">
+          <div class="foto-kosong"></div>
+          <span>
+            <span class="berita-tag">Kegiatan</span>
+            <strong>[Judul berita]</strong>
+            <small>[Tanggal]</small>
+          </span>
+        </a>
+        <a href="berita.html" class="berita-kecil">
+          <div class="foto-kosong"></div>
+          <span>
+            <span class="berita-tag">Kegiatan</span>
+            <strong>[Judul berita]</strong>
+            <small>[Tanggal]</small>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alumni-cuplikan">
+  <div class="wadah kepala-bagian">
+    <div>
+      <span class="label">Alumni</span>
+      <h2 class="judul-bagian">Jejak para alumni</h2>
+      <p class="pengantar">Kenangan setiap angkatan yang pernah belajar di SMP Negeri 2 Julok.</p>
+    </div>
+    <a href="alumni.html" class="tombol tombol-garis-biru">Lihat galeri alumni →</a>
+  </div>
+
+  <div class="jalur-wadah">
+    <!-- BARIS ATAS -->
+    <div class="jalur">
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <!-- salinan kedua baris atas di sini -->
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+    </div>
+
+    <!-- BARIS BAWAH -->
+    <div class="jalur balik">
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <!-- salinan kedua baris bawah di sini -->
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+      <div class="foto-alumni">[Alumni angkatan 20XX]</div>
+    </div>
+  </div>
+</section>
   </main>
 
-  <footer>
-  <div class="footer-isi">
+  <footer class="kaki">
+  <div class="wadah kaki-isi">
     <div>
-      <h3>SMP Negeri 2 Julok</h3>
-      <p>Jl. Medan - Banda Aceh, Desa Alue Cek Doy, Kec. Julok, Kab. Aceh Timur, Aceh</p>
+      <div class="kaki-identitas">
+        <img src="img/logo.jpeg" alt="" class="logo">
+        <strong>SMP Negeri 2 Julok</strong>
+      </div>
+      <p>Religius dan berkualitas.</p>
     </div>
 
     <div>
-      <h3>Menu Cepat</h3>
-      <ul>
-        <li><a href="profil.html">Profil Sekolah</a></li>
-        <li><a href="program.html">Program Unggulan</a></li>
-        <li><a href="kontak.html">Info PPDB</a></li>
+      <h4>Alamat</h4>
+      <p>Jl. Medan – Banda Aceh, Desa Alue Cek Doy, Kec. Julok, Kab. Aceh Timur, Aceh 24457</p>
+    </div>
+
+    <div>
+      <h4>Kontak</h4>
+      <p>
+        <a href="mailto:smp2julok@gmail.com">smp2julok@gmail.com</a><br>
+        +62 823-7263-8752
+      </p>
+    </div>
+
+    <div>
+      <h4>Tautan</h4>
+      <ul class="kaki-menu">
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="program.html">Program</a></li>
+        <li><a href="guru.html">Guru &amp; Staf</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="alumni.html">Alumni</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
       </ul>
-    </div>
-
-    <div>
-      <h3>Kontak</h3>
-      <p>Email: <a href="mailto:smp2julok@gmail.com">smp2julok@gmail.com</a></p>
-      <p>Telepon: (isi nanti)</p>
     </div>
   </div>
 
-  <p class="hak-cipta">&copy; 2026 SMP Negeri 2 Julok</p>
+  <div class="wadah kaki-bawah">
+    © 2026 SMP Negeri 2 Julok · NPSN 10101923
+  </div>
 </footer>
 <a href="#" class="tombol-atas" aria-label="Kembali ke atas">
   <svg viewBox="0 0 24 24" width="24" height="24">
     <path d="M6 20l6-5 6 5M6 15l6-5 6 5M6 10l6-5 6 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>
 </a>
-<a href="https://wa.me/6280000000000" class="tombol-wa" target="_blank" rel="noopener" aria-label="Chat WhatsApp sekolah">💬</a>
+<a href="https://wa.me/6282372638752?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20tentang%20SMP%20Negeri%202%20Julok." class="tombol-wa" target="_blank" rel="noopener" aria-label="Chat WhatsApp sekolah">
+  <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M9.2 7.5h1.6l.9 2.2-1.1.8a6 6 0 0 0 2.9 2.9l.8-1.1 2.2.9v1.6a1.2 1.2 0 0 1-1.3 1.2A8.2 8.2 0 0 1 8 8.8a1.2 1.2 0 0 1 1.2-1.3z" fill="currentColor"/>
+  </svg>
+</a>
 <script src="js/menu.js"></script>
 </body>
 </html>

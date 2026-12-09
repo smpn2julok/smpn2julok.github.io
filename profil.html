@@ -4,67 +4,164 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Profil - SMP Negeri 2 Julok</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-   <header>
-  <div class="identitas">
-    <img src="img/logo.jpeg" alt="Logo SMP Negeri 2 Julok" class="logo">
-    <div>
-      <h1>SMP Negeri 2 Julok</h1>
-      <p>Kabupaten Aceh Timur, Aceh</p>
-    </div>
+ <header class="kepala">
+  <div class="wadah kepala-isi">
+    <a href="index.html" class="identitas">
+      <img src="img/logo.jpeg" alt="Logo SMP Negeri 2 Julok" class="logo">
+      <span class="identitas-teks">
+        <strong>SMP Negeri 2 Julok</strong>
+        <small>Kabupaten Aceh Timur</small>
+      </span>
+    </a>
+
+    <button class="tombol-menu" aria-label="Buka menu">☰</button>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html" class="aktif">Profil</a></li>
+        <li><a href="program.html">Program</a></li>
+        <li><a href="guru.html">Guru &amp; Staf</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="alumni.html">Alumni</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
   </div>
-  <button class="tombol-menu" aria-label="Buka menu">☰</button>
-  <nav>
-    <ul>
-      <li><a href="index.html">Beranda</a></li>
-      <li><a href="program.html">Program</a></li>
-      <li><a href="guru.html">Guru & Staf</a></li>
-      <li><a href="kegiatan.html">Kegiatan</a></li>
-      <li><a href="kontak.html">Kontak & PPDB</a></li>
-    </ul>
-  </nav>
-</header>       
+</header>
 
   <main>
-    <section>
-      <h2>Identitas Sekolah</h2>
-      <table>
-        <tr>
-  <th>NPSN</th>
-  <td>10101923</td>
-</tr>
-<tr>
-  <th>Akreditasi</th>
-  <td>B</td>
-</tr>
-<tr>
-  <th>Kepala Sekolah</th>
-  <td>Sridawati, S.Pd.</td>
-</tr>
-<tr>
-  <th>Alamat</th>
-  <td>Jl. Medan - Banda Aceh, Desa Alue Cek Doy, Kec. Julok, Kab. Aceh Timur</td>
-</tr>
-      </table>
-    </section>
 
-    <section>
-      <h2>Sejarah Singkat</h2>
-      <p>Ceritakan kapan sekolah berdiri dan perkembangannya di sini.</p>
-    </section>
-
-    <section>
-  <h2>Visi</h2>
-  <p class="visi">"Terwujudnya peserta didik yang religius dan berkualitas"</p>
+    <section class="banner">
+  <div class="banner-isi">
+    <span class="jejak">Beranda / Profil</span>
+    <h1>Profil Sekolah</h1>
+    <p>Mengenal lebih dekat identitas, sejarah, visi, dan misi SMP Negeri 2 Julok.</p>
+  </div>
 </section>
 
-<section>
-  <h2>Misi</h2>
-  <ol>
+<section class="sambutan-lengkap" id="sambutan">
+  <div class="wadah sambutan-lengkap-isi">
+    <div class="sambutan-lengkap-foto">
+      <div class="foto-kosong">[Foto Kepala Sekolah]</div>
+      <strong>Sridawati</strong>
+      <small>Kepala SMP Negeri 2 Julok</small>
+    </div>
+
+    <div class="sambutan-lengkap-teks">
+      <span class="label">Sambutan Kepala Sekolah</span>
+      <h2 class="judul-bagian">Assalamu’alaikum warahmatullahi wabarakatuh.</h2>
+      <p>[Isi sambutan lengkap, salin dari guru.html di folder lama, lalu minta persetujuan mamak. Paragraf pertama berisi ucapan selamat datang dan rasa syukur.]</p>
+      <p>[Paragraf kedua tentang komitmen sekolah: unggul dalam ilmu, mulia dalam akhlak.]</p>
+      <p>[Paragraf penutup dan harapan untuk siswa, orang tua, dan masyarakat.]</p>
+      <p class="salam-penutup">Wassalamu’alaikum warahmatullahi wabarakatuh.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sejarah">
+  <div class="wadah sejarah-isi">
+    <div class="tengah">
+      <span class="label">Sejarah</span>
+      <h2 class="judul-bagian">Perjalanan sekolah dari masa ke masa</h2>
+      <p class="pengantar">Berawal pada 1998, sempat melewati masa sulit, dan terus tumbuh sampai hari ini.</p>
+    </div>
+
+    <details class="lipat">
+      <summary><span class="tombol tombol-biru tombol-lipat"></span></summary>
+
+      <div class="garis-waktu">
+        <div class="peristiwa kiri">
+          <div class="kartu-peristiwa">
+            <span class="tahun">1998</span>
+            <strong>Menerima siswa pertama</strong>
+            <p>SMP Negeri 2 Julok mulai menerima pendaftaran siswa untuk pertama kalinya. [Tambahkan: siapa perintisnya dan berapa siswa angkatan pertama.]</p>
+          </div>
+          <span class="titik"></span>
+        </div>
+
+        <div class="peristiwa kanan">
+          <div class="kartu-peristiwa">
+            <span class="tahun">1999</span>
+            <strong>Masa konflik</strong>
+            <p>Di tengah masa konflik Aceh, gedung sekolah sempat dibakar. [Tambahkan: di mana siswa belajar sementara setelah itu.]</p>
+          </div>
+          <span class="titik"></span>
+        </div>
+
+        <div class="peristiwa kiri">
+          <div class="kartu-peristiwa">
+            <span class="tahun">[Tahun]</span>
+            <strong>Bangkit kembali</strong>
+            <p>[Gedung sekolah dibangun kembali dan kegiatan belajar berjalan seperti biasa.]</p>
+          </div>
+          <span class="titik"></span>
+        </div>
+
+        <div class="peristiwa kanan">
+          <div class="kartu-peristiwa">
+            <span class="tahun">[Tahun]</span>
+            <strong>Lulusan pertama &amp; akreditasi</strong>
+            <p>[Angkatan pertama lulus, lalu sekolah memperoleh akreditasi B.]</p>
+          </div>
+          <span class="titik"></span>
+        </div>
+
+        <div class="peristiwa kiri sekarang">
+          <div class="kartu-peristiwa">
+            <span class="tahun">Sekarang</span>
+            <strong>Terus berkembang</strong>
+            <p>[Kondisi sekolah saat ini: jumlah siswa, program unggulan, dan harapan ke depan.]</p>
+          </div>
+          <span class="titik"></span>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section class="identitas-sekolah">
+  <div class="wadah dua-kolom">
+    <div class="kolom-judul">
+      <span class="label">Identitas</span>
+      <h2 class="judul-bagian">Data sekolah</h2>
+    </div>
+
+<div class="tabel-data">
+  <div class="baris-data"><span>Nama sekolah</span><strong>SMP Negeri 2 Julok</strong></div>
+  <div class="baris-data"><span>NPSN</span><strong>10101923</strong></div>
+  <div class="baris-data"><span>Jenjang</span><strong>SMP</strong></div>
+  <div class="baris-data"><span>Status</span><strong>Negeri</strong></div>
+  <div class="baris-data"><span>Akreditasi</span><strong>B</strong></div>
+  <div class="baris-data"><span>Kurikulum</span><strong>Kurikulum Merdeka</strong></div>
+  <div class="baris-data"><span>Waktu belajar</span><strong>Pagi, 6 hari sekolah</strong></div>
+  <div class="baris-data"><span>Jumlah siswa</span><strong>220 siswa dalam 9 rombongan belajar</strong></div>
+  <div class="baris-data"><span>Mulai menerima siswa</span><strong>1998</strong></div>
+  <div class="baris-data"><span>Izin operasional</span><strong>5 Januari 1999</strong></div>
+  <div class="baris-data"><span>Alamat</span><strong>Jl. Medan – Banda Aceh, Desa Alue Cek Doy, Kec. Julok, Kab. Aceh Timur, Aceh 24457, Aceh 24457</strong></div>
+</div>
+  </div>
+</section>
+
+<section class="visi-misi">
+  <div class="wadah">
+    <div class="tengah">
+      <span class="label">Visi</span>
+      <p class="visi-teks">“Terwujudnya peserta didik yang religius dan berkualitas.”</p>
+    </div>
+
+    <div class="dua-kolom misi">
+      <div class="kolom-judul">
+        <span class="label">Misi</span>
+        <h2 class="judul-bagian">Langkah kami mewujudkan visi</h2>
+      </div>
+
+      <ol class="daftar-misi">
     <li>Melaksanakan proses belajar serta bimbingan secara efektif sehingga siswa dapat berkembang secara optimal sesuai dengan potensi yang dimiliki.</li>
     <li>Menumbuhkembangkan semangat berjuang dan disiplin secara berkesinambungan pada setiap warga sekolah.</li>
     <li>Melaksanakan kegiatan keagamaan dan sosial secara kontinu.</li>
@@ -73,12 +170,21 @@
     <li>Melaksanakan kegiatan intra maupun ekstrakurikuler yang menumbuhkan keterampilan dan kemandirian.</li>
     <li>Menumbuhkembangkan sikap peduli lingkungan melalui pembelajaran UKS yang berkelanjutan.</li>
     <li>Melaksanakan program pembinaan dan pengembangan potensi peserta didik dalam memenangkan lomba akademik dan nonakademik pada tingkat Kabupaten, Provinsi, dan Nasional.</li>
-  </ol>
-</section>
+      </ol>
+    </div>
 
-<section>
-  <h2>Indikator Keberhasilan</h2>
-  <ol>
+    <details class="indikator">
+      <summary>
+  <span class="indikator-ikon">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
+  </span>
+  <span class="indikator-judul">
+    <strong>Indikator keberhasilan</strong>
+    <small>7 tanda bahwa visi dan misi sekolah tercapai</small>
+  </span>
+  <span class="indikator-tanda"></span>
+</summary>
+      <ol>
     <li>Terciptanya lulusan yang berprestasi dan berkarakter.</li>
     <li>Terwujudnya lembaga dan lingkungan yang baik dan nyaman.</li>
     <li>Terlaksananya Kurikulum Merdeka secara utuh di sekolah.</li>
@@ -86,42 +192,99 @@
     <li>Terpenuhinya standar tenaga pendidik dan kependidikan.</li>
     <li>Terlaksananya sistem penilaian proses dan penilaian hasil yang terukur dan berkelanjutan.</li>
     <li>Terwujudnya pendidikan yang bermartabat dan bernuansa Islami.</li>
-  </ol>
+      </ol>
+    </details>
+  </div>
 </section>
-  </main>
 
-<footer>
-  <div class="footer-isi">
-    <div>
-      <h3>SMP Negeri 2 Julok</h3>
-      <p>Jl. Medan - Banda Aceh, Desa Alue Cek Doy, Kec. Julok, Kab. Aceh Timur, Aceh</p>
-    </div>
+<section class="daftar-kepsek">
+  <div class="wadah">
+    <span class="label">Sejarah Kepemimpinan</span>
+    <h2 class="judul-bagian">Kepala sekolah dari masa ke masa</h2>
 
-    <div>
-      <h3>Menu Cepat</h3>
-      <ul>
-        <li><a href="profil.html">Profil Sekolah</a></li>
-        <li><a href="program.html">Program Unggulan</a></li>
-        <li><a href="kontak.html">Info PPDB</a></li>
-      </ul>
-    </div>
-
-    <div>
-      <h3>Kontak</h3>
-      <p>Email: <a href="mailto:smp2julok@gmail.com">smp2julok@gmail.com</a></p>
-      <p>Telepon: (isi nanti)</p>
+    <div class="kisi-kepsek">
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-1</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-2</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-3</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-4</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-5</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-6</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-7</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-8</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-9</small></div>
+      <div class="kepsek"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–[Tahun]</span><strong>[Nama]</strong><small>Kepala sekolah ke-10</small></div>
+      <div class="kepsek sekarang"><div class="kepsek-foto">[Foto]</div><span class="kepsek-periode">[Tahun]–sekarang</span><strong>Sridawati</strong><small>Kepala sekolah ke-11 · saat ini</small></div>
     </div>
   </div>
+</section>
+
+<section class="ajakan">
+  <div class="wadah">
+    <a href="fasilitas.html" class="ajakan-kotak">
+      <span>
+        <span class="label label-terang">Fasilitas</span>
+        <strong>Lihat sarana dan prasarana sekolah</strong>
+      </span>
+      <span class="ajakan-panah">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+</span>
+    </a>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="kaki">
+  <div class="wadah kaki-isi">
+    <div>
+      <div class="kaki-identitas">
+        <img src="img/logo.jpeg" alt="" class="logo">
+        <strong>SMP Negeri 2 Julok</strong>
+      </div>
+      <p>Religius dan berkualitas.</p>
+    </div>
+
+    <div>
+      <h4>Alamat</h4>
+      <p>Jl. Medan – Banda Aceh, Desa Alue Cek Doy, Kec. Julok, Kab. Aceh Timur, Aceh 24457</p>
+    </div>
+
+    <div>
+      <h4>Kontak</h4>
+      <p>
+        <a href="mailto:smp2julok@gmail.com">smp2julok@gmail.com</a><br>
+        +62 823-7263-8752
+      </p>
+    </div>
+
+    <div>
+      <h4>Tautan</h4>
+      <ul class="kaki-menu">
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="program.html">Program</a></li>
+        <li><a href="guru.html">Guru &amp; Staf</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="alumni.html">Alumni</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wadah kaki-bawah">
+    © 2026 SMP Negeri 2 Julok · NPSN 10101923
+  </div>
+</footer>
 <a href="#" class="tombol-atas" aria-label="Kembali ke atas">
   <svg viewBox="0 0 24 24" width="24" height="24">
     <path d="M6 20l6-5 6 5M6 15l6-5 6 5M6 10l6-5 6 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>
 </a>
-  <a href="https://wa.me/6280000000000" class="tombol-wa" target="_blank" rel="noopener" aria-label="Chat WhatsApp sekolah">💬</a>
-  <p class="hak-cipta">&copy; 2026 SMP Negeri 2 Julok</p>
-</footer>
-
+<a href="https://wa.me/6282372638752?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20tentang%20SMP%20Negeri%202%20Julok." class="tombol-wa" target="_blank" rel="noopener" aria-label="Chat WhatsApp sekolah">
+  <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M9.2 7.5h1.6l.9 2.2-1.1.8a6 6 0 0 0 2.9 2.9l.8-1.1 2.2.9v1.6a1.2 1.2 0 0 1-1.3 1.2A8.2 8.2 0 0 1 8 8.8a1.2 1.2 0 0 1 1.2-1.3z" fill="currentColor"/>
+  </svg>
+</a>
 <script src="js/menu.js"></script>
-
 </body>
 </html>

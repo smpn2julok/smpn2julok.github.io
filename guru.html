@@ -3,100 +3,168 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Profil - SMP Negeri 2 Julok</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <title>Guru &amp; Staf - SMP Negeri 2 Julok</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-   <header>
-  <div class="identitas">
-    <img src="img/logo.jpeg" alt="Logo SMP Negeri 2 Julok" class="logo">
-    <div>
-      <h1>SMP Negeri 2 Julok</h1>
-      <p>Kabupaten Aceh Timur, Aceh</p>
-    </div>
+ <header class="kepala">
+  <div class="wadah kepala-isi">
+    <a href="index.html" class="identitas">
+      <img src="img/logo.jpeg" alt="Logo SMP Negeri 2 Julok" class="logo">
+      <span class="identitas-teks">
+        <strong>SMP Negeri 2 Julok</strong>
+        <small>Kabupaten Aceh Timur</small>
+      </span>
+    </a>
+
+    <button class="tombol-menu" aria-label="Buka menu">☰</button>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="program.html">Program</a></li>
+        <li><a href="guru.html" class="aktif">Guru &amp; Staf</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="alumni.html">Alumni</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
   </div>
-  <button class="tombol-menu" aria-label="Buka menu">☰</button>
-  <nav>
-    <ul>
-      <li><a href="index.html">Beranda</a></li>
-      <li><a href="program.html">Program</a></li>
-      <li><a href="guru.html" class="aktif">Guru & Staf</a></li>
-      <li><a href="kegiatan.html">Kegiatan</a></li>
-      <li><a href="kontak.html">Kontak & PPDB</a></li>
-    </ul>
-  </nav>
-</header>        
+</header>
 
   <main>
-  <section>
-    <h2>Sambutan Kepala Sekolah</h2>
-    <blockquote>
-      <p>Assalamu'alaikum warahmatullahi wabarakatuh.</p>
-      <p>Puji syukur kita panjatkan ke hadirat Allah SWT, karena atas rahmat dan karunia-Nya SMP Negeri 2 Julok kini hadir melalui website resmi. Shalawat dan salam semoga selalu tercurah kepada Nabi Muhammad SAW.</p>
-      <p>Website ini kami hadirkan sebagai sarana informasi dan komunikasi antara sekolah dengan orang tua, masyarakat, dan seluruh pihak yang ingin mengenal SMP Negeri 2 Julok lebih dekat. Melalui website ini, kami ingin berbagi informasi tentang profil sekolah, program unggulan, kegiatan siswa, serta penerimaan peserta didik baru.</p>
-      <p>Sesuai dengan visi kami, yaitu <strong>"Terwujudnya peserta didik yang religius dan berkualitas"</strong>, kami berkomitmen untuk mendidik siswa tidak hanya unggul dalam ilmu pengetahuan, tetapi juga memiliki akhlak yang mulia. Salah satu wujudnya adalah program tahfidz Qur'an, yang kami harapkan dapat membentuk karakter siswa yang dekat dengan Al-Qur'an dan menjadikannya pedoman dalam kehidupan sehari-hari.</p>
-      <p>Kami menyadari bahwa keberhasilan pendidikan tidak dapat dicapai oleh sekolah sendiri. Oleh karena itu, kami mengajak orang tua dan masyarakat untuk terus bekerja sama dalam membimbing anak-anak kita menjadi generasi yang berprestasi, berkarakter, dan bermanfaat bagi agama, bangsa, dan daerah.</p>
-      <p>Akhir kata, semoga website ini bermanfaat bagi kita semua. Terima kasih atas kepercayaan dan dukungan yang telah diberikan kepada SMP Negeri 2 Julok.</p>
-      <p>Wassalamu'alaikum warahmatullahi wabarakatuh.</p>
-    </blockquote>
-    <p class="nama-kepsek">Sridawati, S.Pd<br>Kepala SMP Negeri 2 Julok</p>
-  </section>
 
-  <section>
-    <h2>Daftar Guru & Staf</h2>
-    <div class="daftar-guru">
-      <article class="kartu-guru">
-        <h3>Nama Guru 1</h3>
-        <p>Guru Matematika</p>
-      </article>
-      <article class="kartu-guru">
-        <h3>Nama Guru 2</h3>
-        <p>Guru Bahasa Indonesia</p>
-      </article>
-      <article class="kartu-guru">
-        <h3>Nama Guru 3</h3>
-        <p>Guru IPA</p>
-      </article>
-      <article class="kartu-guru">
-        <h3>Nama Guru 4</h3>
-        <p>Guru Pendidikan Agama Islam</p>
-      </article>
-    </div>
-  </section>
-</main>
+    <section class="banner">
+  <div class="banner-isi">
+    <span class="jejak">Beranda / Guru &amp; Staf</span>
+    <h1>Guru &amp; Staf</h1>
+    <p>Pendidik dan tenaga kependidikan yang membimbing siswa setiap hari.</p>
+  </div>
+</section>
 
-<footer>
-  <div class="footer-isi">
-    <div>
-      <h3>SMP Negeri 2 Julok</h3>
-      <p>Jl. Medan - Banda Aceh, Desa Alue Cek Doy, Kec. Julok, Kab. Aceh Timur, Aceh</p>
+<!-- PIMPINAN -->
+<section class="pimpinan-bagian">
+  <div class="wadah">
+    <span class="label">Pimpinan</span>
+    <h2 class="judul-bagian">Pimpinan sekolah</h2>
+    <div class="kisi-pimpinan">
+      <div class="pimpinan utama">
+        <div class="pimpinan-foto">[Foto]</div>
+        <span><small>Kepala Sekolah</small><strong>Sridawati, S.Pd</strong></span>
+      </div>
+            <div class="garis-bagan" aria-hidden="true"></div>
+      <div class="pimpinan">
+        <div class="pimpinan-foto">[Foto]</div>
+        <span><small>Wakasek Kurikulum</small><strong>Azizah, S.Pd</strong></span>
+      </div>
+      <div class="pimpinan">
+        <div class="pimpinan-foto">[Foto]</div>
+        <span><small>Wakasek Kesiswaan</small><strong>Siti Zahara, S.Si</strong></span>
+      </div>
+      <div class="pimpinan">
+        <div class="pimpinan-foto">[Foto]</div>
+        <span><small>Wakasek Sarana Prasarana</small><strong>Rahmatillah, S.Pd</strong></span>
+      </div>
     </div>
 
-    <div>
-      <h3>Menu Cepat</h3>
-      <ul>
-        <li><a href="profil.html">Profil Sekolah</a></li>
-        <li><a href="program.html">Program Unggulan</a></li>
-        <li><a href="kontak.html">Info PPDB</a></li>
-      </ul>
-    </div>
-
-    <div>
-      <h3>Kontak</h3>
-      <p>Email: <a href="mailto:smp2julok@gmail.com">smp2julok@gmail.com</a></p>
-      <p>Telepon: (isi nanti)</p>
+    <div class="angka-kecil">
+  <span><strong data-angka="27">27</strong> Guru</span>
+  <span><strong data-angka="9">9</strong> Tenaga kependidikan</span>
+  <span><strong data-angka="11">11</strong> Mata pelajaran</span>
     </div>
   </div>
+</section>
+
+<!-- GURU: kartu bergeser (dibuat oleh js/guru.js) -->
+<section class="guru-bagian">
+  <div class="wadah">
+    <span class="label">Dewan Guru</span>
+    <h2 class="judul-bagian">Guru mata pelajaran</h2>
+    <p class="pengantar">Arahkan kursor ke kartu untuk menghentikan gerakan dan membaca pesan dari guru.</p>
+  </div>
+
+  <div class="jalur-wadah">
+    <div class="pita-guru" id="baris-atas"></div>
+    <div class="pita-guru balik" id="baris-bawah"></div>
+  </div>
+</section>
+
+<!-- KUTIPAN -->
+<section class="kutipan-bagian">
+  <div class="wadah">
+    <div class="kutipan-pita">
+      <p>“Kami tidak hanya mengajar pelajaran, tetapi juga menemani siswa tumbuh menjadi pribadi yang baik.”</p>
+      <span>Dewan Guru SMP Negeri 2 Julok</span>
+    </div>
+  </div>
+</section>
+
+<!-- TENAGA KEPENDIDIKAN (dibuat oleh js/guru.js) -->
+<section class="staf-bagian">
+  <div class="wadah">
+    <span class="label">Tenaga Kependidikan</span>
+    <h2 class="judul-bagian">Staf yang mendukung sekolah</h2>
+    <div class="kisi-staf" id="kisi-staf"></div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="kaki">
+  <div class="wadah kaki-isi">
+    <div>
+      <div class="kaki-identitas">
+        <img src="img/logo.jpeg" alt="" class="logo">
+        <strong>SMP Negeri 2 Julok</strong>
+      </div>
+      <p>Religius dan berkualitas.</p>
+    </div>
+
+    <div>
+      <h4>Alamat</h4>
+      <p>Jl. Medan – Banda Aceh, Desa Alue Cek Doy, Kec. Julok, Kab. Aceh Timur, Aceh 24457</p>
+    </div>
+
+    <div>
+      <h4>Kontak</h4>
+      <p>
+        <a href="mailto:smp2julok@gmail.com">smp2julok@gmail.com</a><br>
+        +62 823-7263-8752
+      </p>
+    </div>
+
+    <div>
+      <h4>Tautan</h4>
+      <ul class="kaki-menu">
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="program.html">Program</a></li>
+        <li><a href="guru.html">Guru &amp; Staf</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="alumni.html">Alumni</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wadah kaki-bawah">
+    © 2026 SMP Negeri 2 Julok · NPSN 10101923
+  </div>
+</footer>
 <a href="#" class="tombol-atas" aria-label="Kembali ke atas">
   <svg viewBox="0 0 24 24" width="24" height="24">
     <path d="M6 20l6-5 6 5M6 15l6-5 6 5M6 10l6-5 6 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>
 </a>
-  <a href="https://wa.me/6280000000000" class="tombol-wa" target="_blank" rel="noopener" aria-label="Chat WhatsApp sekolah">💬</a>
-  <p class="hak-cipta">&copy; 2026 SMP Negeri 2 Julok</p>
-</footer>
+<a href="https://wa.me/6282372638752?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20tentang%20SMP%20Negeri%202%20Julok." class="tombol-wa" target="_blank" rel="noopener" aria-label="Chat WhatsApp sekolah">
+  <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M9.2 7.5h1.6l.9 2.2-1.1.8a6 6 0 0 0 2.9 2.9l.8-1.1 2.2.9v1.6a1.2 1.2 0 0 1-1.3 1.2A8.2 8.2 0 0 1 8 8.8a1.2 1.2 0 0 1 1.2-1.3z" fill="currentColor"/>
+  </svg>
+</a>
+<script src="js/guru.js"></script>
 <script src="js/menu.js"></script>
 </body>
 </html>
