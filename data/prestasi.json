@@ -1,97 +1,4 @@
 {
-  "periode": "Semester ... Tahun Ajaran ...",
-  "juara_kelas": [
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara I",
-      "nama": "Asyikalillah"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara II",
-      "nama": "Isna Zuhra"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara III",
-      "nama": "Fatimah Zuhra"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara I",
-      "nama": "Tihajar"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara II",
-      "nama": "Nova Rizki"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara III",
-      "nama": "Syakira Rahmatillah"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara I",
-      "nama": "M. Alkhasyir"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara II",
-      "nama": "Alifia Humaira"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara III",
-      "nama": "Munawarah"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara I",
-      "nama": "Maisura"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara II",
-      "nama": "Khairin Nufus"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara III",
-      "nama": "Nurul Husna"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara I",
-      "nama": "Zaskia"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara II",
-      "nama": "Safa Nursinta"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara III",
-      "nama": "Lutfia Munawarah"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara I",
-      "nama": "Naurah Azkia"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara II",
-      "nama": "Zulaikha"
-    },
-    {
-      "kelas": "Kelas ...",
-      "juara": "Juara III",
-      "nama": "Nurhasanah"
-    }
-  ],
   "lomba": [
     {
       "tahun": 2026,
@@ -281,6 +188,99 @@
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
       "foto": "/img/prestasi/piala-04.jpg"
+    }
+  ],
+  "periode": "Tes panel admin",
+  "juara_kelas": [
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara I",
+      "nama": "Asyikalillah"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara II",
+      "nama": "Isna Zuhra"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara III",
+      "nama": "Fatimah Zuhra"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara I",
+      "nama": "Tihajar"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara II",
+      "nama": "Nova Rizki"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara III",
+      "nama": "Syakira Rahmatillah"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara I",
+      "nama": "M. Alkhasyir"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara II",
+      "nama": "Alifia Humaira"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara III",
+      "nama": "Munawarah"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara I",
+      "nama": "Maisura"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara II",
+      "nama": "Khairin Nufus"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara III",
+      "nama": "Nurul Husna"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara I",
+      "nama": "Zaskia"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara II",
+      "nama": "Safa Nursinta"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara III",
+      "nama": "Lutfia Munawarah"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara I",
+      "nama": "Naurah Azkia"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara II",
+      "nama": "Zulaikha"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara III",
+      "nama": "Nurhasanah"
     }
   ]
 }
