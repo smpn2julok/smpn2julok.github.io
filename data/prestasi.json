@@ -1,0 +1,286 @@
+{
+  "periode": "Semester ... Tahun Ajaran ...",
+  "juara_kelas": [
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara I",
+      "nama": "Asyikalillah"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara II",
+      "nama": "Isna Zuhra"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara III",
+      "nama": "Fatimah Zuhra"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara I",
+      "nama": "Tihajar"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara II",
+      "nama": "Nova Rizki"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara III",
+      "nama": "Syakira Rahmatillah"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara I",
+      "nama": "M. Alkhasyir"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara II",
+      "nama": "Alifia Humaira"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara III",
+      "nama": "Munawarah"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara I",
+      "nama": "Maisura"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara II",
+      "nama": "Khairin Nufus"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara III",
+      "nama": "Nurul Husna"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara I",
+      "nama": "Zaskia"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara II",
+      "nama": "Safa Nursinta"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara III",
+      "nama": "Lutfia Munawarah"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara I",
+      "nama": "Naurah Azkia"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara II",
+      "nama": "Zulaikha"
+    },
+    {
+      "kelas": "Kelas ...",
+      "juara": "Juara III",
+      "nama": "Nurhasanah"
+    }
+  ],
+  "lomba": [
+    {
+      "tahun": 2026,
+      "juara": "Juara 3",
+      "lomba": "Karnaval HUT RI (18 Agustus)",
+      "kategori": "seni",
+      "tingkat": "Kecamatan",
+      "keterangan": "Se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-17.jpg"
+    },
+    {
+      "tahun": 2026,
+      "juara": "Juara 1",
+      "lomba": "Lompat Goni Putri",
+      "kategori": "permainan",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-18.jpg"
+    },
+    {
+      "tahun": 2026,
+      "juara": "Juara 1",
+      "lomba": "Bawa Bola Keseimbangan Putri",
+      "kategori": "permainan",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-19.jpg"
+    },
+    {
+      "tahun": 2026,
+      "juara": "Juara 3",
+      "lomba": "Bawa Bola Keseimbangan Putra",
+      "kategori": "permainan",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-20.jpg"
+    },
+    {
+      "tahun": 2026,
+      "juara": "Juara 2",
+      "lomba": "Sepak Penalti",
+      "kategori": "olahraga",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-21.jpg"
+    },
+    {
+      "tahun": 2025,
+      "juara": "Juara 2",
+      "lomba": "Engrang",
+      "kategori": "permainan",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-11.jpg"
+    },
+    {
+      "tahun": 2025,
+      "juara": "Juara 2",
+      "lomba": "Lari Goni Putra",
+      "kategori": "permainan",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-12.jpg"
+    },
+    {
+      "tahun": 2025,
+      "juara": "Juara 1",
+      "lomba": "Lari Goni Putri",
+      "kategori": "permainan",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-13.jpg"
+    },
+    {
+      "tahun": 2025,
+      "juara": "Juara 3",
+      "lomba": "Tarik Tambang Putra",
+      "kategori": "permainan",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-14.jpg"
+    },
+    {
+      "tahun": 2025,
+      "juara": "Juara 2",
+      "lomba": "Bakiak Putra",
+      "kategori": "permainan",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-15.jpg"
+    },
+    {
+      "tahun": 2025,
+      "juara": "Juara 3",
+      "lomba": "Bakiak Putra",
+      "kategori": "permainan",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-16.jpg"
+    },
+    {
+      "tahun": 2024,
+      "juara": "Juara 2",
+      "lomba": "Atletik O2SN",
+      "kategori": "olahraga",
+      "tingkat": "Lainnya",
+      "keterangan": "O2SN tingkat SMP",
+      "foto": "/img/prestasi/piala-10.jpg"
+    },
+    {
+      "tahun": 2024,
+      "juara": "Juara 3",
+      "lomba": "Lari Goni Putra",
+      "kategori": "permainan",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-05.jpg"
+    },
+    {
+      "tahun": 2024,
+      "juara": "Juara 1",
+      "lomba": "Bakiak Putri",
+      "kategori": "permainan",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-06.jpg"
+    },
+    {
+      "tahun": 2024,
+      "juara": "Juara 3",
+      "lomba": "Bakiak Putra",
+      "kategori": "permainan",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-07.jpg"
+    },
+    {
+      "tahun": 2024,
+      "juara": "Juara 2",
+      "lomba": "Engrang Putra",
+      "kategori": "permainan",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-08.jpg"
+    },
+    {
+      "tahun": 2024,
+      "juara": "Juara 3",
+      "lomba": "Karnaval",
+      "kategori": "seni",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-09.jpg"
+    },
+    {
+      "tahun": 2023,
+      "juara": "Juara 1",
+      "lomba": "Engrang",
+      "kategori": "permainan",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-02.jpg"
+    },
+    {
+      "tahun": 2023,
+      "juara": "Juara 2",
+      "lomba": "Bakiak",
+      "kategori": "permainan",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-03.jpg"
+    },
+    {
+      "tahun": 2023,
+      "juara": "Juara 3",
+      "lomba": "Lari Goni Putra",
+      "kategori": "permainan",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-01.jpg"
+    },
+    {
+      "tahun": 2023,
+      "juara": "Juara 3",
+      "lomba": "Karnaval",
+      "kategori": "seni",
+      "tingkat": "Kecamatan",
+      "keterangan": "SMP/MTs se-Kecamatan Julok",
+      "foto": "/img/prestasi/piala-04.jpg"
+    }
+  ]
+}

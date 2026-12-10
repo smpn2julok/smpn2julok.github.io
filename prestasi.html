@@ -71,11 +71,12 @@
     <span class="jejak">Beranda / Kegiatan / Prestasi</span>
     <h1>Prestasi Sekolah</h1>
     <p>Kebanggaan yang diraih siswa dan sekolah dari berbagai lomba.</p>
+    <!-- angka dihitung otomatis dari data/prestasi.json oleh js/prestasi.js -->
     <div class="angka-prestasi">
-      <span><strong data-angka="5">5</strong><small>Juara 1</small></span>
-      <span><strong data-angka="7">7</strong><small>Juara 2</small></span>
-      <span><strong data-angka="9">9</strong><small>Juara 3</small></span>
-      <span><strong data-angka="21">21</strong><small>Total prestasi</small></span>
+      <span><strong id="angka-juara1">0</strong><small>Juara 1</small></span>
+      <span><strong id="angka-juara2">0</strong><small>Juara 2</small></span>
+      <span><strong id="angka-juara3">0</strong><small>Juara 3</small></span>
+      <span><strong id="angka-total">0</strong><small>Total prestasi</small></span>
     </div>
   </div>
 </section>
@@ -161,36 +162,8 @@
       </div>
     </div>
 
-    <div class="tabel-prestasi">
-      <!-- 2026 -->
-      <div class="baris-prestasi" data-kategori="seni"><span class="tahun-kecil">2026</span><span><strong>Karnaval HUT RI (18 Agustus)</strong><small>Se-Kecamatan Julok</small></span><span class="bidang-label">Seni</span><strong>Juara 3 · Kec.</strong></div>
-      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2026</span><span><strong>Lompat Goni Putri</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 1 · Kec.</strong></div>
-      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2026</span><span><strong>Bawa Bola Keseimbangan Putri</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 1 · Kec.</strong></div>
-      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2026</span><span><strong>Bawa Bola Keseimbangan Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 3 · Kec.</strong></div>
-      <div class="baris-prestasi" data-kategori="olahraga"><span class="tahun-kecil">2026</span><span><strong>Sepak Penalti</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Olahraga</span><strong>Juara 2 · Kec.</strong></div>
-
-      <!-- 2025 -->
-      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2025</span><span><strong>Engrang</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 2 · Kec.</strong></div>
-      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2025</span><span><strong>Lari Goni Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 2 · Kec.</strong></div>
-      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2025</span><span><strong>Lari Goni Putri</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 1 · Kec.</strong></div>
-      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2025</span><span><strong>Tarik Tambang Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 3 · Kec.</strong></div>
-      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2025</span><span><strong>Bakiak Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 2 · Kec.</strong></div>
-      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2025</span><span><strong>Bakiak Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 3 · Kec.</strong></div>
-
-      <!-- 2024 -->
-      <div class="baris-prestasi" data-kategori="olahraga"><span class="tahun-kecil">2024</span><span><strong>Atletik O2SN</strong><small>Tingkat SMP</small></span><span class="bidang-label">Olahraga</span><strong>Juara 2 · O2SN</strong></div>
-      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2024</span><span><strong>Lari Goni Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 3 · Kec.</strong></div>
-      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2024</span><span><strong>Bakiak Putri</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 1 · Kec.</strong></div>
-      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2024</span><span><strong>Bakiak Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 3 · Kec.</strong></div>
-      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2024</span><span><strong>Engrang Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 2 · Kec.</strong></div>
-      <div class="baris-prestasi" data-kategori="seni"><span class="tahun-kecil">2024</span><span><strong>Karnaval</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Seni</span><strong>Juara 3 · Kec.</strong></div>
-
-      <!-- 2023 -->
-      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2023</span><span><strong>Engrang</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 1 · Kec.</strong></div>
-      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2023</span><span><strong>Bakiak</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 2 · Kec.</strong></div>
-      <div class="baris-prestasi" data-kategori="permainan"><span class="tahun-kecil">2023</span><span><strong>Lari Goni Putra</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Permainan</span><strong>Juara 3 · Kec.</strong></div>
-      <div class="baris-prestasi" data-kategori="seni"><span class="tahun-kecil">2023</span><span><strong>Karnaval</strong><small>SMP/MTs se-Kecamatan Julok</small></span><span class="bidang-label">Seni</span><strong>Juara 3 · Kec.</strong></div>
-    </div>
+    <!-- baris-baris tabel dibuat otomatis dari data/prestasi.json oleh js/prestasi.js -->
+    <div class="tabel-prestasi" id="tabel-lomba"></div>
   </div>
 </section>
 
