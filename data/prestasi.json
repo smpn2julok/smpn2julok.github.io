@@ -7,7 +7,9 @@
       "kategori": "seni",
       "tingkat": "Kecamatan",
       "keterangan": "Se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-17.jpg"
+      "foto": "/img/prestasi/piala-17.jpg",
+      "lemari": true,
+      "unggulan": false
     },
     {
       "tahun": 2026,
@@ -16,7 +18,9 @@
       "kategori": "permainan",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-18.jpg"
+      "foto": "/img/prestasi/piala-18.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2026,
@@ -25,7 +29,9 @@
       "kategori": "permainan",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-19.jpg"
+      "foto": "/img/prestasi/piala-19.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2026,
@@ -34,7 +40,9 @@
       "kategori": "permainan",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-20.jpg"
+      "foto": "/img/prestasi/piala-20.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2026,
@@ -43,7 +51,9 @@
       "kategori": "olahraga",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-21.jpg"
+      "foto": "/img/prestasi/piala-21.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2025,
@@ -52,7 +62,9 @@
       "kategori": "permainan",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-11.jpg"
+      "foto": "/img/prestasi/piala-11.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2025,
@@ -61,7 +73,9 @@
       "kategori": "permainan",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-12.jpg"
+      "foto": "/img/prestasi/piala-12.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2025,
@@ -70,7 +84,9 @@
       "kategori": "permainan",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-13.jpg"
+      "foto": "/img/prestasi/piala-13.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2025,
@@ -79,7 +95,9 @@
       "kategori": "permainan",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-14.jpg"
+      "foto": "/img/prestasi/piala-14.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2025,
@@ -88,7 +106,9 @@
       "kategori": "permainan",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-15.jpg"
+      "foto": "/img/prestasi/piala-15.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2025,
@@ -97,7 +117,9 @@
       "kategori": "permainan",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-16.jpg"
+      "foto": "/img/prestasi/piala-16.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2024,
@@ -106,7 +128,9 @@
       "kategori": "olahraga",
       "tingkat": "Lainnya",
       "keterangan": "O2SN tingkat SMP",
-      "foto": "/img/prestasi/piala-10.jpg"
+      "foto": "/img/prestasi/piala-10.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2024,
@@ -115,7 +139,9 @@
       "kategori": "permainan",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-05.jpg"
+      "foto": "/img/prestasi/piala-05.jpg",
+      "lemari": true,
+      "unggulan": false
     },
     {
       "tahun": 2024,
@@ -124,7 +150,9 @@
       "kategori": "permainan",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-06.jpg"
+      "foto": "/img/prestasi/piala-06.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2024,
@@ -133,7 +161,9 @@
       "kategori": "permainan",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-07.jpg"
+      "foto": "/img/prestasi/piala-07.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2024,
@@ -142,7 +172,9 @@
       "kategori": "permainan",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-08.jpg"
+      "foto": "/img/prestasi/piala-08.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2024,
@@ -151,7 +183,9 @@
       "kategori": "seni",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-09.jpg"
+      "foto": "/img/prestasi/piala-09.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2023,
@@ -160,7 +194,9 @@
       "kategori": "permainan",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-02.jpg"
+      "foto": "/img/prestasi/piala-02.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2023,
@@ -169,7 +205,9 @@
       "kategori": "permainan",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-03.jpg"
+      "foto": "/img/prestasi/piala-03.jpg",
+      "lemari": true,
+      "unggulan": false
     },
     {
       "tahun": 2023,
@@ -178,7 +216,9 @@
       "kategori": "permainan",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-01.jpg"
+      "foto": "/img/prestasi/piala-01.jpg",
+      "lemari": false,
+      "unggulan": false
     },
     {
       "tahun": 2023,
@@ -187,7 +227,9 @@
       "kategori": "seni",
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
-      "foto": "/img/prestasi/piala-04.jpg"
+      "foto": "/img/prestasi/piala-04.jpg",
+      "lemari": false,
+      "unggulan": false
     }
   ],
   "periode": "Semester... Tahun ajaran...",
