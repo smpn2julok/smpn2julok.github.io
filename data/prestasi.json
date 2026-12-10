@@ -188,6 +188,14 @@
       "tingkat": "Kecamatan",
       "keterangan": "SMP/MTs se-Kecamatan Julok",
       "foto": "/img/prestasi/piala-04.jpg"
+    },
+    {
+      "tahun": 2026,
+      "juara": "Juara 1",
+      "lomba": "tes lomba",
+      "kategori": "olahraga",
+      "tingkat": "Kecamatan",
+      "foto": "/img/prestasi/contoh.jpeg"
     }
   ],
   "periode": "Semester... Tahun ajaran...",
