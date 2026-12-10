@@ -55,6 +55,12 @@ content:
           - name: foto
             label: Foto piala
             type: image
+          - name: lemari
+            label: Tampilkan di lemari piala
+            type: boolean
+          - name: unggulan
+            label: Jadikan prestasi unggulan (pilih maksimal 3)
+            type: boolean
 
       - name: periode
         label: Periode juara kelas (contoh, Semester Ganjil 2025/2026)
