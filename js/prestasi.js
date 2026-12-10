@@ -34,6 +34,7 @@ const singkatanTingkat = {
 // ----- nama kategori yang tampil di tabel -----
 const namaKategori = {
   'permainan': 'Permainan',
+  'lainnya': 'Lainnya',
   'olahraga': 'Olahraga',
   'seni': 'Seni',
   'akademik': 'Akademik',
@@ -95,18 +96,38 @@ function tampilkanTabel(lomba) {
     tabel.appendChild(baris);
   });
 
-  // tombol saring kategori di atas tabel
-  const tombolSaring = document.querySelectorAll('.daftar-prestasi-bagian .saring-tombol');
-  tombolSaring.forEach(function (tombol) {
+  // tombol saring kategori: dibuat otomatis, hanya kategori yang ada datanya
+  const wadahTombol = document.getElementById('saring-kategori');
+  if (!wadahTombol) return;
+
+  const urutanKategori = ['akademik', 'olahraga', 'seni', 'keagamaan', 'pramuka', 'permainan', 'lainnya'];
+  const adaKategori = [];
+  lomba.forEach(function (item) {
+    if (adaKategori.indexOf(item.kategori) === -1) adaKategori.push(item.kategori);
+  });
+  adaKategori.sort(function (a, b) {
+    const ia = urutanKategori.indexOf(a), ib = urutanKategori.indexOf(b);
+    return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+  });
+
+  // nama tombol (sedikit lebih panjang dari label di tabel)
+  const namaTombol = { 'permainan': 'Lomba Permainan' };
+
+  ['semua'].concat(adaKategori).forEach(function (kategori) {
+    const label = kategori === 'semua' ? 'Semua'
+                : (namaTombol[kategori] || namaKategori[kategori] || kategori);
+    const tombol = buat('button', 'saring-tombol' + (kategori === 'semua' ? ' aktif' : ''), label);
+    tombol.dataset.saring = kategori;
+
     tombol.addEventListener('click', function () {
-      tombolSaring.forEach(function (t) { t.classList.remove('aktif'); });
+      wadahTombol.querySelectorAll('.saring-tombol').forEach(function (t) { t.classList.remove('aktif'); });
       tombol.classList.add('aktif');
-      const pilihan = tombol.dataset.saring;
       tabel.querySelectorAll('.baris-prestasi').forEach(function (baris) {
-        const cocok = pilihan === 'semua' || baris.dataset.kategori === pilihan;
+        const cocok = kategori === 'semua' || baris.dataset.kategori === kategori;
         baris.classList.toggle('sembunyi', !cocok);
       });
     });
+    wadahTombol.appendChild(tombol);
   });
 }
 
