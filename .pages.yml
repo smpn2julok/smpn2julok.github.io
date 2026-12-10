@@ -39,6 +39,10 @@ content:
                 - { value: permainan, label: Lomba Permainan }
                 - { value: olahraga, label: Olahraga }
                 - { value: seni, label: Seni }
+                - { value: akademik, label: Akademik }
+                - { value: keagamaan, label: Keagamaan }
+                - { value: pramuka, label: Pramuka }
+                - { value: lainnya, label: Lainnya }      
           - name: tingkat
             label: Tingkat
             type: select
