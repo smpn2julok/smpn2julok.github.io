@@ -187,6 +187,101 @@ function tampilkanFoto(lomba) {
 }
 
 // =====================================================
+// 3b. PRESTASI UNGGULAN & LEMARI PIALA
+// Admin mencentang "Jadikan prestasi unggulan" / "Tampilkan di lemari piala".
+// Kalau belum ada yang dicentang, dipilih otomatis yang juaranya paling tinggi.
+// =====================================================
+
+// peringkat juara: makin kecil makin tinggi
+function peringkat(juara) {
+  const urutan = ['Juara 1', 'Juara 2', 'Juara 3', 'Harapan 1', 'Harapan 2', 'Harapan 3'];
+  const i = urutan.indexOf(juara);
+  return i === -1 ? 99 : i;
+}
+
+// urutkan: juara tertinggi dulu, lalu tahun terbaru
+function urutTerbaik(daftar) {
+  return daftar.slice().sort(function (a, b) {
+    return (peringkat(a.juara) - peringkat(b.juara)) || (b.tahun - a.tahun);
+  });
+}
+
+// gambar piala (SVG) dengan ukuran & warna tertentu
+function gambarPiala(lebar, warna) {
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('width', lebar);
+  svg.setAttribute('height', Math.round(lebar * 1.25));
+  svg.setAttribute('viewBox', '0 0 40 50');
+  svg.setAttribute('fill', warna);
+  svg.setAttribute('aria-hidden', 'true');
+  svg.innerHTML =
+    '<path d="M10 4h20v10a10 10 0 0 1-20 0zM10 7H4v4a7 7 0 0 0 7 7M30 7h6v4a7 7 0 0 1-7 7"/>' +
+    '<rect x="17" y="24" width="6" height="10"/>' +
+    '<rect x="11" y="34" width="18" height="5" rx="1"/>' +
+    '<rect x="8" y="40" width="24" height="6" rx="1"/>';
+  return svg;
+}
+
+function tampilkanUnggulan(lomba) {
+  const wadah = document.getElementById('kisi-unggulan');
+  if (!wadah) return;
+
+  let pilihan = lomba.filter(function (x) { return x.unggulan; });
+  if (pilihan.length === 0) pilihan = urutTerbaik(lomba);
+  pilihan = pilihan.slice(0, 3);
+
+  const gaya = ['kilau-gelap', 'kilau-biru', 'kilau-terang'];
+
+  pilihan.forEach(function (item, i) {
+    const kartu = buat('div', 'kilau ' + gaya[i % 3]);
+
+    const atas = buat('div', 'kilau-atas');
+    atas.appendChild(gambarPiala(48, '#ffffff'));
+    const tingkat = item.tingkat === 'Lainnya'
+      ? (item.keterangan || 'Prestasi')
+      : 'Tingkat ' + item.tingkat;
+    atas.appendChild(buat('span', 'tingkat', tingkat));
+
+    kartu.appendChild(atas);
+    kartu.appendChild(buat('span', 'juara', item.juara));
+    kartu.appendChild(buat('strong', '', item.lomba));
+    kartu.appendChild(buat('small', '', (namaKategori[item.kategori] || item.kategori) + ' · ' + item.tahun));
+    wadah.appendChild(kartu);
+  });
+}
+
+function tampilkanLemari(lomba) {
+  const lemari = document.getElementById('lemari-piala');
+  if (!lemari) return;
+
+  let pilihan = lomba.filter(function (x) { return x.lemari; });
+  if (pilihan.length === 0) pilihan = urutTerbaik(lomba).slice(0, 7);
+
+  // ukuran & warna piala sesuai juara
+  function gaya(juara) {
+    if (juara === 'Juara 1') return { lebar: 54, warna: '#0a1f3c' };
+    if (juara === 'Juara 2') return { lebar: 46, warna: '#0b4f8a' };
+    if (juara === 'Juara 3') return { lebar: 40, warna: '#3f78b5' };
+    return { lebar: 34, warna: '#9cb7d6' };
+  }
+
+  // 4 piala per rak
+  for (let i = 0; i < pilihan.length; i += 4) {
+    const rak = buat('div', 'rak');
+    pilihan.slice(i, i + 4).forEach(function (item) {
+      const g = gaya(item.juara);
+      const piala = buat('div', 'piala');
+      piala.appendChild(gambarPiala(g.lebar, g.warna));
+      piala.appendChild(buat('span', '', item.juara + ' ' + item.lomba + ', ' + item.tahun));
+      rak.appendChild(piala);
+    });
+    lemari.appendChild(rak);
+    lemari.appendChild(buat('div', 'papan-rak'));
+  }
+}
+
+// =====================================================
 // 4. JUARA KELAS
 // =====================================================
 function tampilkanJuaraKelas(periode, daftar) {
@@ -219,6 +314,8 @@ fetch('data/prestasi.json')
     tampilkanAngka(lomba);
     tampilkanTabel(lomba);
     tampilkanFoto(lomba);
+    tampilkanUnggulan(lomba);
+    tampilkanLemari(lomba);
     tampilkanJuaraKelas(data.periode, data.juara_kelas || []);
   })
   .catch(function (salah) {
