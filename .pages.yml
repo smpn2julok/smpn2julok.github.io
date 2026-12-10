@@ -1,0 +1,80 @@
+media:
+  input: img/prestasi
+  output: /img/prestasi
+
+content:
+  - name: prestasi
+    label: Prestasi
+    type: file
+    path: data/prestasi.json
+    fields:
+      - name: lomba
+        label: Prestasi Lomba
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{tahun} - {juara} {lomba}'
+        fields:
+          - name: tahun
+            label: Tahun
+            type: number
+            required: true
+          - name: juara
+            label: Juara
+            type: select
+            required: true
+            options:
+              values: [Juara 1, Juara 2, Juara 3, Harapan 1, Harapan 2, Harapan 3]
+          - name: lomba
+            label: Nama lomba
+            type: string
+            required: true
+          - name: kategori
+            label: Kategori
+            type: select
+            required: true
+            options:
+              values:
+                - { value: permainan, label: Lomba Permainan }
+                - { value: olahraga, label: Olahraga }
+                - { value: seni, label: Seni }
+          - name: tingkat
+            label: Tingkat
+            type: select
+            required: true
+            options:
+              values: [Kecamatan, Kabupaten, Provinsi, Nasional, Internasional, Lainnya]
+          - name: keterangan
+            label: Keterangan (contoh, SMP/MTs se-Kecamatan Julok)
+            type: string
+          - name: foto
+            label: Foto piala
+            type: image
+
+      - name: periode
+        label: Periode juara kelas (contoh, Semester Ganjil 2025/2026)
+        type: string
+
+      - name: juara_kelas
+        label: Juara Kelas
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{kelas} - {juara} {nama}'
+        fields:
+          - name: kelas
+            label: Kelas
+            type: string
+            required: true
+          - name: juara
+            label: Juara
+            type: select
+            required: true
+            options:
+              values: [Juara I, Juara II, Juara III]
+          - name: nama
+            label: Nama siswa
+            type: string
+            required: true
