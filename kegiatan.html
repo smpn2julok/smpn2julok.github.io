@@ -53,51 +53,13 @@
         <span class="label">Berita</span>
         <h2 class="judul-bagian">Kabar sekolah</h2>
       </div>
-      <div class="saring">
-        <button class="saring-tombol aktif" data-saring="semua">Semua</button>
-        <button class="saring-tombol" data-saring="kegiatan">Kegiatan</button>
-        <button class="saring-tombol" data-saring="prestasi">Prestasi</button>
-      </div>
+      <!-- tombol saring kategori dibuat otomatis oleh js/berita.js -->
+      <div class="saring" id="saring-berita"></div>
     </div>
 
-    <!-- berita utama -->
-    <a href="berita.html" class="berita-sorot">
-      <div class="foto-kosong">[Foto berita utama]</div>
-      <div class="berita-sorot-teks">
-        <span class="berita-tag">Berita utama · [Tanggal]</span>
-        <h3>[Judul berita utama]</h3>
-        <p>[Ringkasan berita utama.]</p>
-        <span class="baca">Baca selengkapnya →</span>
-      </div>
-    </a>
-
-    <!-- kartu berita -->
-    <div class="kisi-berita">
-      <a href="berita.html" class="kartu-berita" data-kategori="kegiatan">
-        <div class="foto-kosong">[Foto]</div>
-        <div class="kartu-berita-teks"><span class="berita-tag">Kegiatan · [Tanggal]</span><strong>[Judul berita]</strong><p>[Ringkasan singkat dua baris tentang kegiatan ini.]</p></div>
-      </a>
-      <a href="berita.html" class="kartu-berita" data-kategori="prestasi">
-        <div class="foto-kosong">[Foto]</div>
-        <div class="kartu-berita-teks"><span class="berita-tag">Prestasi · [Tanggal]</span><strong>[Judul berita]</strong><p>[Ringkasan singkat dua baris tentang kegiatan ini.]</p></div>
-      </a>
-      <a href="berita.html" class="kartu-berita" data-kategori="kegiatan">
-        <div class="foto-kosong">[Foto]</div>
-        <div class="kartu-berita-teks"><span class="berita-tag">Kegiatan · [Tanggal]</span><strong>[Judul berita]</strong><p>[Ringkasan singkat dua baris tentang kegiatan ini.]</p></div>
-      </a>
-      <a href="berita.html" class="kartu-berita" data-kategori="prestasi">
-        <div class="foto-kosong">[Foto]</div>
-        <div class="kartu-berita-teks"><span class="berita-tag">Prestasi · [Tanggal]</span><strong>[Judul berita]</strong><p>[Ringkasan singkat dua baris tentang kegiatan ini.]</p></div>
-      </a>
-      <a href="berita.html" class="kartu-berita" data-kategori="kegiatan">
-        <div class="foto-kosong">[Foto]</div>
-        <div class="kartu-berita-teks"><span class="berita-tag">Kegiatan · [Tanggal]</span><strong>[Judul berita]</strong><p>[Ringkasan singkat dua baris tentang kegiatan ini.]</p></div>
-      </a>
-      <a href="berita.html" class="kartu-berita" data-kategori="kegiatan">
-        <div class="foto-kosong">[Foto]</div>
-        <div class="kartu-berita-teks"><span class="berita-tag">Kegiatan · [Tanggal]</span><strong>[Judul berita]</strong><p>[Ringkasan singkat dua baris tentang kegiatan ini.]</p></div>
-      </a>
-    </div>
+    <!-- berita utama & kartu berita dibuat otomatis dari data/berita.json oleh js/berita.js -->
+    <a href="berita.html" class="berita-sorot" id="berita-sorot" style="display: none;"></a>
+    <div class="kisi-berita" id="kisi-berita"></div>
 
     <!-- ajakan ke halaman prestasi -->
     <a href="prestasi.html" class="ajakan-kotak" style="margin-top: 48px;">
@@ -183,5 +145,6 @@
 </a>
 <script src="js/menu.js"></script>
 <script src="js/kegiatan.js"></script>
+<script src="js/berita.js"></script>
 </body>
 </html>
