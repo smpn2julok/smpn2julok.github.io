@@ -1,8 +1,81 @@
 media:
-  input: img/prestasi
-  output: /img/prestasi
+  - name: prestasi
+    label: Foto Prestasi
+    input: img/prestasi
+    output: /img/prestasi
+  - name: berita
+    label: Foto Berita
+    input: img/berita
+    output: /img/berita
 
 content:
+  - name: berita
+    label: Berita
+    type: file
+    path: data/berita.json
+    fields:
+      - name: berita
+        label: Daftar Berita
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{tanggal} - {judul}'
+        fields:
+          - name: id
+            label: Kode berita (otomatis, jangan diubah)
+            type: uuid
+          - name: judul
+            label: Judul berita
+            type: string
+            required: true
+          - name: tanggal
+            label: Tanggal
+            type: date
+            required: true
+          - name: kategori
+            label: Kategori
+            type: select
+            required: true
+            options:
+              values:
+                - { value: kegiatan, label: Kegiatan }
+                - { value: prestasi, label: Prestasi }
+                - { value: pengumuman, label: Pengumuman }
+          - name: penulis
+            label: Penulis
+            type: string
+          - name: ringkasan
+            label: Ringkasan singkat (1-2 kalimat, tampil di kartu)
+            type: text
+          - name: foto
+            label: Foto utama
+            type: image
+            options:
+              media: berita
+          - name: keterangan_foto
+            label: Keterangan foto utama
+            type: string
+          - name: isi
+            label: Isi berita
+            type: rich-text
+            options:
+              format: html
+              media: berita
+          - name: foto_tambahan
+            label: Foto tambahan (tampil berdua-dua di bawah isi)
+            type: image
+            list: true
+            options:
+              media: berita
+          - name: tagar
+            label: Tagar (tanpa tanda #)
+            type: string
+            list: true
+          - name: utama
+            label: Jadikan berita utama
+            type: boolean
+
   - name: prestasi
     label: Prestasi
     type: file
@@ -42,7 +115,7 @@ content:
                 - { value: akademik, label: Akademik }
                 - { value: keagamaan, label: Keagamaan }
                 - { value: pramuka, label: Pramuka }
-                - { value: lainnya, label: Lainnya }      
+                - { value: lainnya, label: Lainnya }
           - name: tingkat
             label: Tingkat
             type: select
@@ -55,6 +128,8 @@ content:
           - name: foto
             label: Foto piala
             type: image
+            options:
+              media: prestasi
           - name: lemari
             label: Tampilkan di lemari piala
             type: boolean
